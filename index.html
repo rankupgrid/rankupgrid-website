@@ -1,2472 +1,324 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>RankUpGrid | Digital Growth for Ambitious Businesses</title>
-<meta name="description" content="RankUpGrid builds digital growth systems — Google visibility, social media, websites and conversion-focused experiences — for ambitious businesses ready to grow." />
-<meta name="theme-color" content="#05070D" />
-
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:title" content="RankUpGrid | Digital Growth for Ambitious Businesses" />
-<meta property="og:description" content="We build digital growth systems that help ambitious businesses become more visible, more credible and more competitive online." />
-<meta property="og:url" content="https://rankupgrid.com" />
-<meta property="og:site_name" content="RankUpGrid" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="RankUpGrid | Digital Growth for Ambitious Businesses" />
-<meta name="twitter:description" content="Strategy. Visibility. Content. Websites. Conversion. Growth." />
-
-
-  <title>RankUpGrid | Digital Growth for Ambitious Businesses</title>
-
-  <link rel="icon" type="image/png" href="faviconlogo.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RankUpGrid | Digital Growth Agency in India for Ambitious Businesses</title>
+<meta name="description" content="RankUpGrid is a digital growth agency offering Google Business Profile optimization, local SEO, social media, content, websites and ads for ambitious businesses in India and worldwide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "RankUpGrid",
-  "description": "Digital growth systems for ambitious businesses — local visibility, social media, websites and conversion-focused digital marketing.",
-  "url": "https://rankupgrid.com",
-  "telephone": "+91-8433971377",
-  "email": "hello@rankupgrid.com",
-  "sameAs": ["https://instagram.com/rankupgrid"]
-}
-</script>
-
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy-950:#05070d;
-    --navy-900:#0a0f1c;
-    --navy-850:#0d1424;
-    --navy-800:#121b30;
-    --line:rgba(226,236,255,0.09);
-    --line-strong:rgba(226,236,255,0.16);
-    --blue-500:#2f6fed;
-    --blue-400:#5b8bf5;
-    --blue-300:#8fb4ff;
-    --ice-050:#f6f9ff;
-    --ice-100:#eaf1ff;
-    --ice-200:#d7e4ff;
-    --white:#ffffff;
-    --ink-900:#0a0f1c;
-    --ink-600:#3d4763;
-    --slate-500:#63709a;
-    --slate-300:#a9b6d6;
-    --slate-200:#c7d2ea;
-    --line-dark:rgba(10,20,40,0.1);
-    --serif:'Fraunces', 'Iowan Old Style', serif;
-    --sans:'Inter', -apple-system, 'Segoe UI', sans-serif;
-    --ease:cubic-bezier(.16,.84,.44,1);
-    --container: 1240px;
-  }
-
-  *{margin:0;padding:0;box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  @media(prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto;}
-    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
-  }
-  body{
-    font-family:var(--sans);
-    background:var(--navy-950);
-    color:var(--white);
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  img{max-width:100%;display:block;}
-  a{color:inherit; text-decoration:none;}
-  button{font-family:inherit; cursor:pointer;}
-  .wrap{max-width:var(--container); margin:0 auto; padding:0 32px;}
-  @media(max-width:720px){ .wrap{padding:0 22px;} }
-
-  h1,h2,h3,h4{font-family:var(--serif); font-weight:500; letter-spacing:-0.01em; line-height:1.05;}
-  .light-section{background:var(--ice-050); color:var(--ink-900);}
-  .light-section .muted{color:var(--slate-500);}
-  .muted{color:var(--slate-300);}
-
-  ::selection{background:var(--blue-500); color:#fff;}
-
-  /* ---------- Preloader ---------- */
-  #preloader{
-    position:fixed; inset:0; z-index:9999; background:var(--navy-950);
-    display:flex; align-items:center; justify-content:center;
-    transition:opacity .7s var(--ease), visibility .7s var(--ease);
-  }
-  #preloader.hide{opacity:0; visibility:hidden; pointer-events:none;}
-  .pre-mark{
-    font-family:var(--serif); font-size:clamp(28px,5vw,44px); letter-spacing:-0.02em;
-    display:flex; overflow:hidden;
-  }
-  .pre-mark span{display:inline-block; transform:translateY(110%); animation:preUp .7s var(--ease) forwards; }
-  .pre-line{
-    position:absolute; bottom:calc(50% - 46px); height:1px; width:64px; background:var(--blue-400);
-    animation:preLine 1.1s var(--ease) forwards; animation-delay:.15s; transform:scaleX(0); transform-origin:left;
-  }
-  @keyframes preUp{ to{ transform:translateY(0);} }
-  @keyframes preLine{ to{ transform:scaleX(1);} }
-
-  /* ---------- Navbar ---------- */
-  header#nav{
-    position:fixed; top:0; left:0; right:0; z-index:500;
-    padding:22px 0;
-    transition:padding .4s var(--ease), background .4s var(--ease), border-color .4s var(--ease);
-    border-bottom:1px solid transparent;
-  }
-  header#nav.scrolled{
-    padding:14px 0;
-    background:rgba(6,10,20,0.62);
-    backdrop-filter:blur(18px) saturate(140%);
-    -webkit-backdrop-filter:blur(18px) saturate(140%);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-row{display:flex; align-items:center; justify-content:space-between; gap:24px;}
-  .logo{display:flex; align-items:center; gap:10px; font-family:var(--serif); font-size:20px; letter-spacing:-0.01em;}
-  .logo .dot{width:7px;height:7px;border-radius:50%;background:var(--blue-400); box-shadow:0 0 14px 2px rgba(91,139,245,.7);}
-  nav.main-links{display:flex; gap:34px; font-size:14.5px; color:var(--slate-300);}
-  nav.main-links a{position:relative; padding:4px 0;}
-  nav.main-links a::after{
-    content:''; position:absolute; left:0; bottom:0; height:1px; width:0; background:var(--white);
-    transition:width .35s var(--ease);
-  }
-  nav.main-links a:hover{color:var(--white);}
-  nav.main-links a:hover::after{width:100%;}
-  .nav-cta{
-    font-size:13.5px; font-weight:600; color:var(--navy-950); background:var(--white);
-    padding:11px 20px; border-radius:100px; white-space:nowrap;
-  }
-  .burger{display:none; flex-direction:column; gap:5px; background:none; border:0;}
-  .burger span{width:22px; height:1.5px; background:var(--white);}
-  @media(max-width:900px){
-    nav.main-links{display:none;}
-    .burger{display:flex;}
-  }
-  #mobile-menu{
-    position:fixed; inset:0; background:var(--navy-950); z-index:600;
-    display:flex; flex-direction:column; justify-content:center; gap:26px; padding:32px;
-    transform:translateY(-100%); transition:transform .5s var(--ease);
-  }
-  #mobile-menu.open{transform:translateY(0);}
-  #mobile-menu a{font-family:var(--serif); font-size:32px;}
-  #mobile-menu .close-m{position:absolute; top:26px; right:26px; background:none; border:0; color:#fff; font-size:14px;}
-
-  /* ---------- Hero ---------- */
-  #hero{
-    position:relative; min-height:100vh; display:flex; align-items:center;
-    padding:150px 0 90px;
-    background:
-      radial-gradient(1200px 600px at 78% 12%, rgba(47,111,237,.22), transparent 60%),
-      radial-gradient(900px 500px at 10% 90%, rgba(47,111,237,.10), transparent 60%),
-      var(--navy-950);
-    overflow:hidden;
-  }
-  .hero-grid{
-    display:grid; grid-template-columns: 1.05fr .95fr; gap:40px; align-items:center; position:relative; z-index:2;
-  }
-  @media(max-width:980px){ .hero-grid{grid-template-columns:1fr;} }
-  .eyebrow-tag{
-    display:inline-flex; align-items:center; gap:8px; font-size:13px; color:var(--slate-300);
-    border:1px solid var(--line-strong); padding:7px 14px; border-radius:100px; margin-bottom:26px;
-  }
-  .eyebrow-tag .dot{width:6px;height:6px;border-radius:50%;background:var(--blue-400);}
-  h1.hero-h{
-    font-size:clamp(40px, 5.6vw, 74px); max-width:12.5ch;
-  }
-  .hero-h .accent{color:var(--blue-300);}
-  #hero p.sub{
-    margin-top:24px; font-size:18px; line-height:1.6; color:var(--slate-300); max-width:46ch;
-  }
-  .cta-row{display:flex; gap:16px; margin-top:38px; flex-wrap:wrap; align-items:center;}
-  .btn{
-    position:relative; display:inline-flex; align-items:center; justify-content:center;
-    padding:16px 28px; border-radius:100px; font-size:14.5px; font-weight:600;
-    transition:transform .35s var(--ease);
-  }
-  .btn-primary{background:var(--blue-500); color:#fff;}
-  .btn-primary:hover{background:var(--blue-400);}
-  .btn-ghost{color:var(--white); border:1px solid var(--line-strong);}
-  .btn-ghost:hover{border-color:rgba(255,255,255,.5);}
-  .light-section .btn-ghost{color:var(--ink-900); border-color:var(--line-dark);}
-  .hero-visual{position:relative; aspect-ratio:1/1; max-width:560px; justify-self:end;}
-  @media(max-width:980px){ .hero-visual{justify-self:center; margin-top:20px;} }
-  #heroCanvas{width:100%; height:100%; display:block;}
-
-  /* ---------- Trust strip ---------- */
-  #trust{padding:34px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .trust-track{display:flex; gap:0; overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);}
-  .trust-set{display:flex; gap:56px; align-items:center; padding-right:56px; animation:scrollX 26s linear infinite; white-space:nowrap;}
-  .trust-set span{font-family:var(--serif); font-size:19px; color:var(--slate-300); display:flex; align-items:center; gap:56px;}
-  .trust-set span::after{content:'—'; color:var(--line-strong); margin-left:56px;}
-  @keyframes scrollX{ to{ transform:translateX(-50%);} }
-
-  /* ---------- Brand statement ---------- */
-  #statement{padding:150px 0; position:relative;}
-  .statement-text{
-    font-size:clamp(28px, 4.2vw, 52px); max-width:20ch; line-height:1.18;
-  }
-  .word{opacity:.16; transition:opacity .5s var(--ease); display:inline-block;}
-  .word.on{opacity:1;}
-  #statement .sub-copy{margin-top:34px; max-width:56ch; font-size:17px; line-height:1.7; color:var(--slate-300);}
-
-  /* ---------- Section shell ---------- */
-  .section{padding:130px 0;}
-  .section-head{max-width:640px; margin-bottom:64px;}
-  .section-head h2{font-size:clamp(30px,4vw,48px);}
-  .section-head p{margin-top:18px; font-size:16.5px; line-height:1.7; color:var(--slate-300);}
-  .light-section .section-head p{color:var(--slate-500);}
-  .kicker{font-size:13.5px; color:var(--blue-300); margin-bottom:16px; display:block;}
-  .light-section .kicker{color:var(--blue-500);}
-
-  /* reveal utility */
-  .reveal{opacity:0; transform:translateY(28px); transition:opacity .9s var(--ease), transform .9s var(--ease);}
-  .reveal.in{opacity:1; transform:translateY(0);}
-
-  /* ---------- Services ---------- */
-  #services{background:var(--navy-950);}
-  .service-list{border-top:1px solid var(--line);}
-  .service-item{
-    border-bottom:1px solid var(--line); padding:38px 0; cursor:pointer;
-    display:grid; grid-template-columns: 70px 1fr 260px; gap:32px; align-items:start;
-    transition:padding .4s var(--ease);
-  }
-  @media(max-width:860px){ .service-item{grid-template-columns:44px 1fr;} .service-item .service-visual{display:none;} }
-  .service-item .num{font-family:var(--serif); font-size:16px; color:var(--slate-500); padding-top:6px;}
-  .service-item.active .num{color:var(--blue-300);}
-  .service-item h3{font-size:clamp(22px,2.6vw,32px); font-weight:500; transition:color .3s;}
-  .service-item .service-body{
-    max-height:0; overflow:hidden; transition:max-height .55s var(--ease), opacity .45s var(--ease), margin .45s var(--ease);
-    opacity:0;
-  }
-  .service-item.active .service-body{max-height:280px; opacity:1; margin-top:18px;}
-  .service-body ul{display:flex; flex-wrap:wrap; gap:10px 24px; list-style:none; padding:0; color:var(--slate-300); font-size:14.5px;}
-  .service-body ul li{position:relative; padding-left:14px;}
-  .service-body ul li::before{content:''; position:absolute; left:0; top:9px; width:5px; height:5px; border-radius:50%; background:var(--blue-400);}
-  .service-visual{
-    height:120px; border-radius:14px; border:1px solid var(--line); position:relative; overflow:hidden;
-    background:linear-gradient(160deg, rgba(47,111,237,.08), transparent);
-    opacity:0; transform:scale(.96); transition:opacity .5s var(--ease), transform .5s var(--ease);
-  }
-  .service-item.active .service-visual{opacity:1; transform:scale(1);}
-  .service-visual .glow{position:absolute; width:140px; height:140px; border-radius:50%; background:radial-gradient(circle, rgba(91,139,245,.5), transparent 70%); filter:blur(6px);}
-
-  /* ---------- Problem ---------- */
-  #problem{background:var(--ice-050); color:var(--ink-900);}
-  .problem-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line-dark); border:1px solid var(--line-dark); margin-bottom:56px;}
-  @media(max-width:760px){ .problem-grid{grid-template-columns:repeat(2,1fr);} }
-  .problem-cell{background:var(--ice-050); padding:36px 26px; transition:background .35s;}
-  .problem-cell:hover{background:#fff;}
-  .problem-cell p{font-family:var(--serif); font-size:19px; color:var(--ink-900);}
-  .problem-resolve{
-    font-family:var(--serif); font-size:clamp(24px,3.2vw,36px); max-width:18ch; color:var(--ink-900);
-    border-left:2px solid var(--blue-500); padding-left:26px;
-  }
-
-  /* ---------- Growth ecosystem ---------- */
-  #ecosystem{background:var(--navy-950); position:relative;}
-  .eco-wrap{display:flex; flex-direction:column; align-items:center;}
-  .eco-stage{position:relative; width:100%; max-width:760px; aspect-ratio:1/1; margin:0 auto;}
-  .eco-center{
-    position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
-    width:150px; height:150px; border-radius:50%;
-    display:flex; align-items:center; justify-content:center; text-align:center;
-    background:radial-gradient(circle at 35% 30%, var(--navy-800), var(--navy-950));
-    border:1px solid var(--line-strong);
-    font-family:var(--serif); font-size:15px; padding:10px; z-index:3;
-    box-shadow:0 0 60px rgba(47,111,237,.25);
-  }
-  .eco-node{
-    position:absolute; width:104px; height:104px; border-radius:50%; z-index:2;
-    display:flex; align-items:center; justify-content:center; text-align:center;
-    background:var(--navy-900); border:1px solid var(--line); font-size:13px; color:var(--slate-300);
-    transition:border-color .3s, color .3s, background .3s, transform .3s;
-  }
-  .eco-node:hover, .eco-node.active{border-color:var(--blue-400); color:#fff; background:var(--navy-850); transform:scale(1.08);}
-  svg.eco-lines line{stroke:var(--line-strong); stroke-width:1; transition:stroke .3s, stroke-width .3s;}
-  svg.eco-lines line.active{stroke:var(--blue-400); stroke-width:1.6;}
-  .eco-caption{margin-top:44px; min-height:60px; text-align:center; max-width:520px; font-size:15.5px; color:var(--slate-300); transition:opacity .3s;}
-  .eco-caption b{color:#fff; font-weight:600;}
-
-  /* ---------- Process ---------- */
-  #process{background:var(--ice-050); color:var(--ink-900);}
-  .process-row{display:grid; grid-template-columns:110px 1fr; gap:28px; border-top:1px solid var(--line-dark); padding:44px 0;}
-  .process-row:last-child{border-bottom:1px solid var(--line-dark);}
-  .process-row .p-num{font-family:var(--serif); font-size:15px; color:var(--slate-500);}
-  .process-row h3{font-size:clamp(22px,2.6vw,30px); margin-bottom:10px;}
-  .process-row p{color:var(--slate-500); max-width:58ch; font-size:16px; line-height:1.7;}
-
-  /* ---------- Why us ---------- */
-  #why{background:var(--navy-950);}
-  .why-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line);}
-  @media(max-width:760px){ .why-grid{grid-template-columns:1fr;} }
-  .why-cell{background:var(--navy-950); padding:48px 40px 48px 0;}
-  .why-cell:nth-child(2n){padding-left:40px; padding-right:0;}
-  @media(max-width:760px){ .why-cell, .why-cell:nth-child(2n){padding:36px 0;} }
-  .why-cell h3{font-size:clamp(20px,2.4vw,26px); max-width:16ch; margin-bottom:14px;}
-  .why-cell p{color:var(--slate-300); font-size:15px; line-height:1.7; max-width:42ch;}
-
-  /* ---------- Who we work with ---------- */
-/* =========================================================
-   WHO WE WORK WITH
-   ========================================================= */
-
-.who-section {
-  background: #ffffff;
-  position: relative;
-  overflow: hidden;
-}
-
-/* subtle background glow */
-.who-section::before {
-  content: "";
-  position: absolute;
-  width: 500px;
-  height: 500px;
-  top: 5%;
-  right: -250px;
-  border-radius: 50%;
-  background: rgba(37, 99, 235, 0.045);
-  filter: blur(80px);
-  pointer-events: none;
-}
-
-.who-section .section-head {
-  position: relative;
-  z-index: 2;
-}
-
-.who-section .section-head .kicker {
-  color: #2563eb;
-}
-
-.who-section .section-head h2 {
-  color: #0f172a;
-}
-
-.who-section .section-head p {
-  color: #64748b;
-  max-width: 650px;
-}
-
-/* Grid */
-
-.who-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-  margin-top: 55px;
-  position: relative;
-  z-index: 2;
-}
-
-/* Card */
-
-.who-card {
-  position: relative;
-  min-height: 270px;
-  padding: 28px 26px;
-
-  background: #ffffff;
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  border-radius: 22px;
-
-  overflow: hidden;
-
-  box-shadow:
-    0 8px 30px rgba(15, 23, 42, 0.045);
-
-  transition:
-    transform .45s cubic-bezier(.2,.8,.2,1),
-    box-shadow .45s ease,
-    border-color .45s ease;
-}
-
-/* Blue accent line */
-
-.who-card::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-
-  width: 0;
-  height: 3px;
-
-  background: linear-gradient(
-    90deg,
-    #2563eb,
-    #60a5fa
-  );
-
-  transition: width .45s ease;
-}
-
-.who-card:hover::before {
-  width: 100%;
-}
-
-/* Hover */
-
-.who-card:hover {
-  transform: translateY(-10px);
-
-  border-color: rgba(37, 99, 235, 0.22);
-
-  box-shadow:
-    0 25px 55px rgba(15, 23, 42, 0.10),
-    0 8px 25px rgba(37, 99, 235, 0.07);
-}
-
-/* Number */
-
-.who-number {
-  position: absolute;
-  top: 22px;
-  right: 23px;
-
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .12em;
-
-  color: #cbd5e1;
-
-  transition: color .35s ease;
-}
-
-.who-card:hover .who-number {
-  color: #93c5fd;
-}
-
-/* Icon */
-
-.who-icon {
-  width: 52px;
-  height: 52px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  margin-bottom: 25px;
-
-  border-radius: 15px;
-
-  background: #eff6ff;
-  color: #2563eb;
-
-  font-size: 22px;
-  font-weight: 600;
-
-  transition:
-    transform .4s ease,
-    background .4s ease,
-    color .4s ease;
-}
-
-.who-card:hover .who-icon {
-  transform: translateY(-3px) scale(1.08);
-  background: #2563eb;
-  color: #ffffff;
-}
-
-/* Heading */
-
-.who-card h3 {
-  margin: 0 0 10px;
-
-  color: #0f172a;
-
-  font-size: 18px;
-  line-height: 1.3;
-  font-weight: 700;
-
-  letter-spacing: -.02em;
-}
-
-/* Description */
-
-.who-card p {
-  margin: 0;
-
-  color: #64748b;
-
-  font-size: 13.5px;
-  line-height: 1.65;
-
-  max-width: 240px;
-}
-
-/* Arrow */
-
-.who-arrow {
-  position: absolute;
-
-  right: 24px;
-  bottom: 22px;
-
-  font-size: 18px;
-  color: #cbd5e1;
-
-  opacity: 0;
-
-  transform: translate(-5px, 5px);
-
-  transition:
-    opacity .35s ease,
-    transform .35s ease,
-    color .35s ease;
-}
-
-.who-card:hover .who-arrow {
-  opacity: 1;
-  transform: translate(0, 0);
-  color: #2563eb;
-}
-
-/* Bottom CTA */
-
-.who-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-
-  margin-top: 45px;
-  padding: 22px 25px;
-
-  border-top: 1px solid rgba(15, 23, 42, 0.08);
-
-  text-align: center;
-}
-
-.who-bottom span {
-  color: #64748b;
-  font-size: 14px;
-}
-
-.who-bottom a {
-  color: #2563eb;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-
-  transition: color .3s ease;
-}
-
-.who-bottom a:hover {
-  color: #1d4ed8;
-}
-
-
-/* =========================================================
-   RESPONSIVE
-   ========================================================= */
-
-@media(max-width:1100px) {
-
-  .who-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-}
-
-@media(max-width:600px) {
-
-  .who-grid {
-    grid-template-columns: 1fr;
-    gap: 14px;
-    margin-top: 38px;
-  }
-
-  .who-card {
-    min-height: 220px;
-    padding: 25px;
-  }
-
-  .who-card h3 {
-    font-size: 18px;
-  }
-
-  .who-card p {
-    font-size: 13.5px;
-  }
-
-  .who-bottom {
-    flex-direction: column;
-    gap: 7px;
-  }
-
-}
-
-  /* ---------- Work / portfolio ---------- */
-  #work{background:var(--navy-950);}
-  .work-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:24px;}
-  @media(max-width:860px){ .work-grid{grid-template-columns:1fr;} }
-  .work-card{
-    border:1px solid var(--line); border-radius:20px; overflow:hidden; cursor:pointer;
-    background:var(--navy-900); transition:border-color .35s, transform .35s;
-  }
-  .work-card:hover{border-color:var(--line-strong); transform:translateY(-5px);}
-  .work-thumb{
-    aspect-ratio:16/10; position:relative; background:linear-gradient(135deg, var(--navy-800), var(--navy-950));
-    display:flex; align-items:center; justify-content:center; overflow:hidden;
-  }
-  .browser-chrome{position:absolute; top:14px; left:14px; right:14px; display:flex; gap:6px;}
-  .browser-chrome i{width:8px;height:8px;border-radius:50%; background:rgba(255,255,255,.18);}
-  .work-thumb .ph-label{font-size:13px; color:var(--slate-500); border:1px dashed var(--line-strong); padding:8px 16px; border-radius:100px;}
-  .work-info{padding:26px 28px 30px;}
-  .work-info .tag{font-size:12.5px; color:var(--blue-300); margin-bottom:10px; display:block;}
-  .work-info h3{font-size:22px; margin-bottom:8px;}
-  .work-info p{color:var(--slate-300); font-size:14.5px; line-height:1.6;}
-
-  /* Modal */
-  #modal-overlay{
-    position:fixed; inset:0; background:rgba(4,7,14,.72); backdrop-filter:blur(6px);
-    z-index:800; display:flex; align-items:flex-start; justify-content:center; padding:60px 20px;
-    opacity:0; visibility:hidden; transition:opacity .4s var(--ease), visibility .4s var(--ease);
-    overflow-y:auto;
-  }
-  #modal-overlay.open{opacity:1; visibility:visible;}
-  .modal-box{
-    background:var(--navy-900); border:1px solid var(--line-strong); border-radius:22px; max-width:760px; width:100%;
-    padding:52px; position:relative; transform:translateY(24px); transition:transform .45s var(--ease);
-  }
-  #modal-overlay.open .modal-box{transform:translateY(0);}
-  .modal-close{position:absolute; top:24px; right:24px; background:none; border:1px solid var(--line-strong); color:#fff; width:36px; height:36px; border-radius:50%;}
-  .modal-box h3{font-size:clamp(24px,3vw,32px); margin-bottom:6px;}
-  .modal-box .m-tag{color:var(--blue-300); font-size:13px; margin-bottom:24px; display:block;}
-  .modal-box .m-block{margin-top:26px;}
-  .modal-box .m-block h5{font-family:var(--sans); font-size:12.5px; text-transform:none; color:var(--slate-500); margin-bottom:8px; font-weight:600;}
-  .modal-box .m-block p{color:var(--slate-300); font-size:15px; line-height:1.7;}
-
-  /* ---------- Testimonials ---------- */
-  #proof{background:var(--ice-050); color:var(--ink-900);}
-  .proof-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
-  @media(max-width:900px){ .proof-grid{grid-template-columns:1fr;} }
-  .proof-card{border:1px solid var(--line-dark); border-radius:16px; padding:30px; background:#fff;}
-  .proof-card p.quote{font-family:var(--serif); font-size:17px; line-height:1.5; margin-bottom:26px; color:var(--ink-900);}
-  .proof-person{display:flex; align-items:center; gap:12px;}
-  .proof-avatar{width:42px; height:42px; border-radius:50%; background:var(--ice-200); display:flex; align-items:center; justify-content:center; font-size:11px; color:var(--slate-500); text-align:center; line-height:1.2;}
-  .proof-person .name{font-size:14px; font-weight:600;}
-  .proof-person .biz{font-size:13px; color:var(--slate-500);}
-
-  /* ---------- About / Founder ---------- */
-  #about{background:var(--navy-950);}
-  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;}
-  @media(max-width:860px){ .about-grid{grid-template-columns:1fr;} }
-  .about-grid h2{font-size:clamp(28px,3.6vw,44px); max-width:14ch;}
-  .about-list{margin-top:30px; display:flex; flex-wrap:wrap; gap:10px 0; border-top:1px solid var(--line);}
-  .about-list span{width:50%; padding:14px 0; font-size:14.5px; color:var(--slate-300); border-bottom:1px solid var(--line); position:relative; padding-left:16px;}
-  .about-list span::before{content:''; position:absolute; left:0; top:20px; width:5px; height:5px; background:var(--blue-400); border-radius:50%;}
-  @media(max-width:520px){ .about-list span{width:100%;} }
-
-  .founder-card{margin-top:150px; display:grid; grid-template-columns:220px 1fr; gap:40px; align-items:center; border:1px solid var(--line); border-radius:22px; padding:44px;}
-  @media(max-width:700px){ .founder-card{grid-template-columns:1fr; text-align:left;} }
-  .founder-photo{
-    width:100%; aspect-ratio:1/1; border-radius:16px; background:linear-gradient(160deg, var(--navy-800), var(--navy-950));
-    border:1px dashed var(--line-strong); display:flex; align-items:center; justify-content:center; text-align:center;
-    font-size:12.5px; color:var(--slate-500); padding:16px;
-  }
-  .founder-card h4{font-family:var(--serif); font-size:24px; margin-bottom:4px;}
-  .founder-card .role{color:var(--blue-300); font-size:13.5px; margin-bottom:16px; display:block;}
-  .founder-card p{color:var(--slate-300); font-size:15px; line-height:1.7; max-width:52ch;}
-
-  /* ---------- Big CTA ---------- */
-  #bigcta{
-    position:relative; padding:150px 0; overflow:hidden; text-align:center;
-    background:linear-gradient(180deg, var(--navy-950), #071129 60%, var(--navy-950));
-  }
-  .cta-grid-bg{position:absolute; inset:0; opacity:.5;}
-  #bigcta h2{font-size:clamp(32px,5vw,60px); max-width:16ch; margin:0 auto 22px;}
-  #bigcta p{color:var(--slate-300); font-size:17px; max-width:52ch; margin:0 auto 40px;}
-  #bigcta .cta-row{justify-content:center;}
-
-  /* ---------- Contact ---------- */
-  #contact{background:var(--ice-050); color:var(--ink-900);}
-  .contact-grid{display:grid; grid-template-columns:1fr 1.15fr; gap:64px;}
-  @media(max-width:900px){ .contact-grid{grid-template-columns:1fr;} }
-  .contact-info h2{font-size:clamp(30px,3.8vw,46px); margin-bottom:20px;}
-  .contact-info p{color:var(--slate-500); font-size:16px; line-height:1.7; max-width:42ch; margin-bottom:34px;}
-  .contact-detail{display:flex; flex-direction:column; gap:14px; font-size:15.5px;}
-  .contact-detail a{border-bottom:1px solid transparent; transition:border-color .3s;}
-  .contact-detail a:hover{border-color:var(--ink-900);}
-  form#growthForm{display:flex; flex-direction:column; gap:18px;}
-  .f-row{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
-  @media(max-width:560px){ .f-row{grid-template-columns:1fr;} }
-  .field{display:flex; flex-direction:column; gap:8px;}
-  .field label{font-size:13px; color:var(--slate-500);}
-  .field input, .field textarea, .field select{
-    border:1px solid var(--line-dark); background:#fff; padding:14px 16px; border-radius:10px; font-family:inherit; font-size:14.5px; color:var(--ink-900);
-    transition:border-color .3s;
-  }
-  .field input:focus, .field textarea:focus, .field select:focus{outline:none; border-color:var(--blue-500);}
-  form#growthForm button{margin-top:8px; align-self:flex-start;}
-  #form-success{
-    display:none; text-align:center; padding:60px 20px; font-family:var(--serif); font-size:24px; max-width:34ch; margin:0 auto;
-  }
-  #form-success.show{display:block;}
-  #form-success .check{width:52px;height:52px;border-radius:50%; border:1px solid var(--blue-500); display:flex; align-items:center; justify-content:center; margin:0 auto 22px; color:var(--blue-500);}
-
-  /* ---------- Footer ---------- */
-  footer{background:var(--navy-950); border-top:1px solid var(--line); padding:80px 0 30px; position:relative; overflow:hidden;}
-  .footer-top{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px; padding-bottom:60px;}
-  @media(max-width:800px){ .footer-top{grid-template-columns:1fr 1fr;} }
-  .footer-top h5{font-size:13px; color:var(--slate-500); margin-bottom:18px; font-weight:600;}
-  .footer-top a, .footer-top p{color:var(--slate-300); font-size:14.5px; display:block; margin-bottom:10px;}
-  .footer-tagline{font-family:var(--serif); font-size:22px; max-width:16ch; margin-bottom:20px;}
-  .footer-bottom{display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; padding-top:26px; border-top:1px solid var(--line); font-size:13px; color:var(--slate-500);}
-  .footer-legal{display:flex; gap:22px;}
-
-  /* magnetic btn helper */
-  .btn{will-change:transform;}
-  .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    text-decoration: none;
-}
-
-.logo img {
-    width: 38px;
-    height: 38px;
-    object-fit: contain;
-}
-
-.logo span {
-    font-weight: 700;
-    font-size: 1.25rem;
-}
-.client-logo {
-  width: 180px;
-  height: 180px;
-  object-fit: contain;
-  display: block;
-  margin: auto;
-  position: relative;
-  z-index: 2;
-}
-
-.work-thumb {
-  aspect-ratio: 16 / 10;
-  position: relative;
-  background: linear-gradient(
-    135deg,
-    var(--navy-800),
-    var(--navy-950)
-  );
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-}
-
-/* =========================================
-   RANKUPGRID GROWTH SYSTEM
-   ========================================= */
-
-   /* Growth System heading */
-#growth-system .section-head h2 {
-  color: #0f172a;
-}
-
-#growth-system .section-head p {
-  color: #64748b;
-}
-
-#growth-system .section-head .kicker {
-  color: #2563eb;
-}
-
-/* Growth System Section */
-#growth-system {
-  background: #ffffff;
-}
-
-/* Growth system */
-.growth-system {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 22px;
-  margin-top: 55px;
-  position: relative;
-}
-
-/* Connecting line */
-.growth-system::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 8%;
-  right: 8%;
-  height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(37, 99, 235, 0.25),
-    rgba(37, 99, 235, 0.25),
-    transparent
-  );
-  z-index: 0;
-}
-
-/* Cards */
-.growth-card {
-  position: relative;
-  z-index: 1;
-  padding: 34px 28px;
-  min-height: 360px;
-
-  background: #ffffff;
-
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  border-radius: 22px;
-
-  box-shadow:
-    0 10px 30px rgba(15, 23, 42, 0.05),
-    0 2px 8px rgba(15, 23, 42, 0.03);
-
-  transition:
-    transform 0.45s cubic-bezier(.2,.8,.2,1),
-    box-shadow 0.45s ease,
-    border-color 0.45s ease;
-}
-
-/* Hover */
-.growth-card:hover {
-  transform: translateY(-12px);
-  border-color: rgba(37, 99, 235, 0.25);
-
-  box-shadow:
-    0 25px 60px rgba(15, 23, 42, 0.12),
-    0 8px 20px rgba(37, 99, 235, 0.08);
-}
-
-/* Number */
-.growth-number {
-  position: absolute;
-  top: 24px;
-  right: 25px;
-
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-
-  color: rgba(37, 99, 235, 0.45);
-}
-
-/* Icon */
-.growth-icon {
-  width: 58px;
-  height: 58px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  margin-bottom: 28px;
-  border-radius: 16px;
-
-  background: linear-gradient(
-    135deg,
-    #eff6ff,
-    #0b6ae6
-  );
-
-  color: #2563eb;
-
-  font-size: 28px;
-  font-weight: 500;
-
-  transition:
-    transform 0.4s ease,
-    background 0.4s ease;
-}
-
-.growth-card:hover .growth-icon {
-  transform: scale(1.08) rotate(-3deg);
-}
-
-/* Heading */
-.growth-card h3 {
-  margin: 0 0 14px;
-
-  font-size: 23px;
-  line-height: 1.2;
-  font-weight: 700;
-
-  color: #0f172a;
-}
-
-/* Description */
-.growth-card p {
-  margin: 0;
-
-  font-size: 15px;
-  line-height: 1.75;
-
-  color: #64748b;
-}
-
-/* Services */
-.growth-services {
-  display: inline-block;
-
-  margin-top: 28px;
-  padding: 8px 12px;
-
-  border-radius: 8px;
-
-  background: #71747700;
-
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-
-  color: #475569;
-}
-
-/* Bottom statement */
-.growth-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
-
-  margin-top: 55px;
-  padding: 22px 30px;
-
-  border-top: 1px solid rgba(15, 23, 42, 0.08);
-  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
-
-  text-align: center;
-}
-
-.growth-bottom strong {
-  font-size: 16px;
-  font-weight: 700;
-  color: #ed960a;
-}
-
-.growth-bottom span {
-  font-size: 14px;
-  color: #64748b;
-}
-
-
-/* =========================================
-   DARK SECTION VERSION
-   Use this if your ecosystem section
-   has a dark background
-   ========================================= */
-
-#growth-system {
-  position: relative;
-  overflow: hidden;
-}
-
-#growth-system::before {
-  content: "";
-  position: absolute;
-
-  width: 500px;
-  height: 500px;
-
-  top: -250px;
-  right: -180px;
-
-  border-radius: 50%;
-
-  background: rgba(37, 99, 235, 0.06);
-  filter: blur(80px);
-
-  pointer-events: none;
-}
-
-
-/* =========================================
-   RESPONSIVE — TABLET
-   ========================================= */
-
-@media (max-width: 1050px) {
-
-  .growth-system {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .growth-system::before {
-    display: none;
-  }
-
-  .growth-card {
-    min-height: 330px;
-  }
-}
-
-
-/* =========================================
-   RESPONSIVE — MOBILE
-   ========================================= */
-
-@media (max-width: 650px) {
-
-  .growth-system {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    margin-top: 38px;
-  }
-
-  .growth-card {
-    min-height: auto;
-    padding: 28px 24px;
-    border-radius: 18px;
-  }
-
-  .growth-card h3 {
-    font-size: 21px;
-  }
-
-  .growth-card p {
-    font-size: 14px;
-    line-height: 1.7;
-  }
-
-  .growth-icon {
-    width: 52px;
-    height: 52px;
-    margin-bottom: 22px;
-  }
-
-  .growth-bottom {
-    flex-direction: column;
-    gap: 6px;
-    margin-top: 35px;
-    padding: 20px;
-  }
-
-  .growth-bottom strong {
-    font-size: 14px;
-  }
-
-  .growth-bottom span {
-    font-size: 13px;
-  }
-}
-
-
-/* =========================================
-   REDUCED MOTION
-   ========================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-  .growth-card,
-  .growth-icon {
-    transition: none;
-  }
-
-  .growth-card:hover {
-    transform: none;
-  }
-
-  .growth-card:hover .growth-icon {
-    transform: none;
-  }
-}
-
-.founder-photo {
-  width: 280px;
-  height: 340px;
-  flex-shrink: 0;
-  border-radius: 20px;
-  overflow: hidden;
-  background: #f1f5f9;
-}
-
-.founder-photo img {
-  width: 100%;
-  height: 100%;
-  display: block;
-  object-fit: cover;
-  object-position: center;
-}
-
-/* Founder card */
-.founder-card {
-  display: flex;
-  align-items: center;
-  gap: 45px;
-  padding: 35px;
-  border-radius: 24px;
-}
-
-/* Mobile */
-@media (max-width: 700px) {
-  .founder-card {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 28px;
-  }
-
-  .founder-photo {
-    width: 100%;
-    height: 380px;
-  }
-}
-
-/* =========================
-   OUR CLIENTS MARQUEE
-   ========================= */
-
-.clients-marquee {
-  width: 100%;
-  overflow: hidden;
-  margin-top: 50px;
-  padding: 10px 0 25px;
-  position: relative;
-}
-
-.clients-track {
-  display: flex;
-  width: max-content;
-  gap: 22px;
-  animation: clientsScroll 30s linear infinite;
-  will-change: transform;
-}
-
-.client-item {
-  flex-shrink: 0;
-
-  min-width: 250px;
-  height: 100px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  padding: 0 35px;
-
-  border: 1px solid rgba(15, 23, 42, 0.08);
-  border-radius: 18px;
-
-  background: #fff;
-
-  box-shadow:
-    0 8px 25px rgba(15, 23, 42, 0.05);
-
-  transition:
-    transform .35s ease,
-    box-shadow .35s ease,
-    border-color .35s ease;
-}
-
-.client-item span {
-  font-size: 17px;
-  font-weight: 650;
-  color: var(--text, #0f172a);
-  white-space: nowrap;
-}
-
-.client-item:hover {
-  transform: translateY(-6px);
-
-  border-color: rgba(37, 99, 235, .25);
-
-  box-shadow:
-    0 18px 40px rgba(15, 23, 42, .10);
-}
-
-@keyframes clientsScroll {
-
-  from {
-    transform: translateX(0);
-  }
-
-  to {
-    transform: translateX(calc(-50% - 11px));
-  }
-
-}
-
-.clients-marquee:hover .clients-track {
-  animation-play-state: paused;
-}
-
-@media (max-width: 700px) {
-
-  .clients-track {
-    gap: 14px;
-    animation-duration: 24s;
-  }
-
-  .client-item {
-    min-width: 200px;
-    height: 85px;
-    padding: 0 25px;
-  }
-
-  .client-item span {
-    font-size: 14px;
-  }
-
-}
-/* ---------- Mobile CTA Fix ---------- */
-@media (max-width: 600px) {
-
-  .cta-row {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 12px;
-    margin-top: 30px;
-  }
-
-  .cta-row .btn {
-    width: 100%;
-    min-height: 54px;
-    padding: 15px 18px;
-    font-size: 14px;
-    white-space: nowrap;
-    box-sizing: border-box;
-  }
-
-  .cta-row .btn-primary,
-  .cta-row .btn-ghost {
-    width: 100%;
-  }
-
-}
-
-@media (max-width: 700px) {
-  .nav-cta {
-    display: none;
-  }
-}
-
-
-
+:root{--blue:#145BDB;--navy:#07152F;--bg:#fff;--soft:#EAF2FF;--grey:#F5F7FB;--ink:#0d1b36;--mute:#51607a;--line:#dbe3f1;--card:#fff;--navbg:rgba(255,255,255,.82);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07152F;--soft:#0c2349;--grey:#0a1c3b;--ink:#eef3ff;--mute:#a4b3d1;--line:#1c3358;--card:#0c2044;--navbg:rgba(7,21,47,.82);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#07152F;--soft:#0c2349;--grey:#0a1c3b;--ink:#eef3ff;--mute:#a4b3d1;--line:#1c3358;--card:#0c2044;--navbg:rgba(7,21,47,.82);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:92px 0}
+h1,h2,h3{line-height:1.1;letter-spacing:-.025em;margin:0}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);font-weight:800}
+h2{font-size:clamp(1.8rem,3.8vw,2.9rem);font-weight:800;max-width:20ch}
+h3{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}
+p{margin:0}
+.lead{color:var(--mute);font-size:1.1rem;max-width:58ch;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:700;font-size:.97rem;border:1.5px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,91,219,.3)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.light{background:#fff;color:var(--navy);border-color:#fff}
+.btn.outl{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+/* nav */
+header{position:sticky;top:0;z-index:50;background:var(--navbg);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;letter-spacing:-.02em}
+.rg{width:36px;height:36px;border-radius:9px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;letter-spacing:-.04em}
+.links{display:flex;gap:26px;font-weight:600;font-size:.93rem;color:var(--mute)}
+.links a:hover{color:var(--blue)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:10px;width:42px;height:42px;font-size:1.2rem;cursor:pointer}
+.navcta{padding:10px 18px;font-size:.88rem}
+/* hero */
+.hero{padding:64px 0 80px;background:radial-gradient(900px 420px at 80% -10%,var(--soft),transparent 70%)}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1 span{color:var(--blue)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.pos{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;color:var(--mute);font-weight:600;font-size:.92rem;list-style:none;padding:0}
+.pos li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--blue);border-radius:2px;margin-right:9px}
+.eco{width:100%;max-width:470px;margin-left:auto}
+.eco .node{cursor:pointer;transition:transform .25s}
+.eco .node:hover circle{fill:var(--blue)}
+.eco .node:hover text{fill:#fff}
+.dash{stroke-dasharray:5 6;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+/* generic cards */
+.cards{display:grid;gap:18px;margin-top:44px}
+.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}.c2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--blue);transform:translateY(-3px)}
+.card p{color:var(--mute);font-size:.96rem;margin-top:10px}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;margin-bottom:18px;color:var(--blue)}
+.ic svg{width:23px;height:23px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.alt{background:var(--grey)}
+/* services */
+.svc ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:5px;color:var(--mute);font-size:.9rem}
+.svc li::before{content:"✓";color:var(--blue);font-weight:800;margin-right:8px}
+.more{display:inline-block;margin-top:18px;font-weight:700;color:var(--blue);font-size:.93rem}
+/* ecosystem */
+.chain{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.chain button{font:inherit;font-weight:700;padding:14px 20px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:all .2s}
+.chain button[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+.chain button+button::before{content:none}
+.panel{margin-top:18px;padding:28px;border-radius:16px;background:var(--navy);color:#fff;min-height:120px}
+.panel p{color:#c7d6f5;margin-top:8px;max-width:64ch}
+/* expertise */
+.exp{display:grid;grid-template-columns:1fr;gap:16px}
+.mock{height:116px;border-radius:12px;background:var(--grey);border:1px dashed var(--line);padding:12px;position:relative;margin-bottom:18px;display:flex;flex-direction:column;gap:7px;overflow:hidden}
+.mock i{display:block;height:9px;border-radius:5px;background:var(--line)}
+.mock i.b{background:var(--blue);width:42%}
+.mock .row{display:flex;gap:7px;flex:1}.mock .row i{flex:1;height:auto;border-radius:7px}
+.mock .row i.b{width:auto}
+.mock em{position:absolute;right:9px;bottom:6px;font-size:.66rem;font-style:normal;color:var(--mute)}
+.exp ul{list-style:none;padding:0;margin:12px 0 0;font-size:.88rem;color:var(--mute);display:grid;gap:3px}
+.exp li::before{content:"–";margin-right:8px;color:var(--blue)}
+/* industries */
+.ind h3{font-size:1.05rem}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:50px;position:relative}
+.steps::before{content:"";position:absolute;left:5%;right:5%;top:22px;height:2px;background:var(--line)}
+.steps .fill{position:absolute;left:5%;top:22px;height:2px;background:var(--blue);width:0;transition:width 1.6s ease}
+.steps.in .fill{width:90%}
+.step{position:relative;padding:0 12px;text-align:center}
+.step b{display:grid;place-items:center;width:46px;height:46px;margin:0 auto 16px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);color:var(--blue);position:relative;z-index:1}
+.step p{color:var(--mute);font-size:.9rem;margin-top:6px}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";color:var(--blue);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:12px;max-width:70ch}
+/* final cta */
+.final{background:linear-gradient(135deg,var(--navy),#0b2a66);color:#fff;text-align:center}
+.final h2{margin:0 auto;max-width:22ch}
+.final p{color:#c7d6f5;margin:18px auto 0;max-width:56ch}
+.final .cta{justify-content:center}
+/* contact */
+.contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.info{display:grid;gap:14px;margin-top:28px;color:var(--mute)}
+.info a:hover{color:var(--blue)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--card);border:1px solid var(--line);padding:28px;border-radius:18px}
+label{display:grid;gap:6px;font-weight:600;font-size:.86rem}
+.full{grid-column:1/-1}
+input,select,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none}
+.err{color:#d6336c;font-size:.78rem;min-height:1em;font-weight:500}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+#msg{grid-column:1/-1;padding:14px;border-radius:10px;font-size:.92rem;display:none}
+#msg.ok{display:block;background:#e3f7ea;color:#14532d}
+#msg.bad{display:block;background:#fde8ee;color:#8a1538}
+footer{background:var(--navy);color:#a9b9d8;padding:56px 0 90px;font-size:.92rem}
+footer .f{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}
+footer a:hover{color:#fff}
+footer .fl{display:flex;gap:22px;flex-wrap:wrap}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.wa svg{width:28px;height:28px;fill:#fff}
+.sticky{display:none}
+@media (max-width:900px){
+section{padding:68px 0}
+.links,.navcta{display:none}.burger{display:block}
+.links.open{display:grid;position:absolute;left:0;right:0;top:68px;background:var(--bg);padding:18px 22px;border-bottom:1px solid var(--line);gap:16px}
+.hero .grid,.contact{grid-template-columns:1fr}
+.eco{margin:0 auto}
+.c3,.c4,.c2{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr;gap:26px}.steps::before,.steps .fill{display:none}
+.step{text-align:left;display:grid;grid-template-columns:56px 1fr;padding:0}.step b{margin:0}
+form{grid-template-columns:1fr}
+.sticky{display:block;position:fixed;left:14px;right:84px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:55}
+.sticky .btn{width:100%;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+}
+@media (min-width:901px){.exp{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<header><div class="wrap nav">
+<a href="#home" class="logo" aria-label="RankUpGrid home"><span class="rg">RG</span>RankUpGrid</a>
+<nav class="links" id="links" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></nav>
+<a href="#contact" class="btn navcta">Get a Free Growth Audit</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></header>
 
-<div id="preloader">
-  <div style="position:relative;">
-    <div class="pre-mark"><span style="animation-delay:.02s">R</span><span style="animation-delay:.05s">a</span><span style="animation-delay:.08s">n</span><span style="animation-delay:.11s">k</span><span style="animation-delay:.14s">U</span><span style="animation-delay:.17s">p</span><span style="animation-delay:.20s">G</span><span style="animation-delay:.23s">r</span><span style="animation-delay:.26s">i</span><span style="animation-delay:.29s">d</span></div>
-    <div class="pre-line"></div>
-  </div>
+<main id="home">
+<section class="hero"><div class="wrap grid">
+<div>
+<h1>Your Business Deserves More Than Just an Online Presence.</h1>
+<p class="lead">We build powerful digital experiences, strengthen your online visibility and turn your digital presence into a consistent growth engine.</p>
+<div class="cta"><a class="btn" href="#contact">Get a Free Growth Audit</a><a class="btn ghost" href="#services">Explore Our Services</a></div>
+<ul class="pos"><li>Strategy-Led Growth</li><li>Performance-Focused Execution</li><li>Long-Term Digital Partnerships</li></ul>
 </div>
-
-<header id="nav">
-  <div class="wrap nav-row">
-   <a href="#hero" class="logo">
-    <img src="logo.jpeg" alt="RankUpGrid Logo">
-    <span>RankUpGrid</span>
-</a>
-    <nav class="main-links">
-      <a href="#hero">Home</a>
-      <a href="#services">Services</a>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a href="#contact" class="nav-cta">Get a Free Growth Audit</a>
-    <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
-
-<div id="mobile-menu">
-  <button class="close-m" id="closeMBtn">CLOSE ✕</button>
-  <a href="#hero">Home</a>
-  <a href="#services">Services</a>
-  <a href="#process">Process</a>
-  <a href="#work">Work</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
-</div>
-
-<!-- HERO -->
-<section id="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow-tag"><span class="dot"></span>Digital growth systems for ambitious businesses</span>
-      <h1 class="hero-h">Digital Growth for <span class="accent">Ambitious Businesses</span></h1>
-      <p class="sub">We build digital growth systems that help ambitious businesses become more visible, more credible and more competitive online.</p>
-      <div class="cta-row">
-        <a href="#contact" class="btn btn-primary magnetic">Get a Free Growth Audit</a>
-        <a href="#work" class="btn btn-ghost magnetic">Explore Our Work</a>
-      </div>
-    </div>
-    <div class="hero-visual">
-      <canvas id="heroCanvas"></canvas>
-    </div>
-  </div>
-</section>
-
-<!-- TRUST STRIP -->
-<section id="trust">
-  <div class="trust-track">
-    <div class="trust-set">
-      <span>Strategy</span><span>Visibility</span><span>Content</span><span>Websites</span><span>Conversion</span><span>Growth</span>
-    </div>
-    <div class="trust-set" aria-hidden="true">
-      <span>Strategy</span><span>Visibility</span><span>Content</span><span>Websites</span><span>Conversion</span><span>Growth</span>
-    </div>
-  </div>
-</section>
-
-<!-- BRAND STATEMENT -->
-<section id="statement">
-  <div class="wrap">
-    <h2 class="statement-text" id="statementText">Your digital presence should do more than exist. It should work.</h2>
-    <p class="sub-copy reveal">RankUpGrid combines strategy, digital marketing, local visibility, social media, websites and conversion-focused experiences to create a stronger digital growth engine for your business.</p>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section class="section" id="services">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="kicker">What we do</span>
-      <h2>Everything Your Business Needs to Grow Digitally</h2>
-      <p>Four disciplines, one growth system — each one built to support the others.</p>
-    </div>
-
-    <div class="service-list">
-      <div class="service-item active" data-index="0">
-        <div class="num">01</div>
-        <div>
-          <h3>Google Business Profile &amp; Local SEO</h3>
-          <div class="service-body">
-            <ul>
-              <li>Google Business Profile optimization</li>
-              <li>Google Maps visibility</li>
-              <li>Local search strategy</li>
-              <li>Review management</li>
-              <li>Local SEO content</li>
-            </ul>
-          </div>
-        </div>
-        <div class="service-visual"><div class="glow" style="top:10%;left:20%;"></div></div>
-      </div>
-
-      <div class="service-item" data-index="1">
-        <div class="num">02</div>
-        <div>
-          <h3>Social Media Growth</h3>
-          <div class="service-body">
-            <ul>
-              <li>Instagram management</li>
-              <li>Content strategy</li>
-              <li>Reels</li>
-              <li>Static content</li>
-              <li>Creative direction</li>
-              <li>Social media optimization</li>
-            </ul>
-          </div>
-        </div>
-        <div class="service-visual"><div class="glow" style="top:30%;left:50%;"></div></div>
-      </div>
-
-      <div class="service-item" data-index="2">
-        <div class="num">03</div>
-        <div>
-          <h3>Websites &amp; Landing Pages</h3>
-          <div class="service-body">
-            <ul>
-              <li>Business websites</li>
-              <li>Landing pages</li>
-              <li>Conversion-focused UX/UI</li>
-              <li>Mobile-first development</li>
-              <li>Lead-generation experiences</li>
-            </ul>
-          </div>
-        </div>
-        <div class="service-visual"><div class="glow" style="top:0;left:10%;"></div></div>
-      </div>
-
-      <div class="service-item" data-index="3">
-        <div class="num">04</div>
-        <div>
-          <h3>Digital Marketing</h3>
-          <div class="service-body">
-            <ul>
-              <li>Digital growth strategy</li>
-              <li>Lead generation</li>
-              <li>Content marketing</li>
-              <li>Campaign strategy</li>
-              <li>Conversion optimization</li>
-            </ul>
-          </div>
-        </div>
-        <div class="service-visual"><div class="glow" style="top:20%;left:35%;"></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-<!-- PROBLEM -->
-<section class="section" id="problem">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="kicker">The gap</span>
-      <h2>Your customers are searching. Are they finding you?</h2>
-    </div>
-    <div class="problem-grid reveal">
-      <div class="problem-cell"><p>Invisible on Google</p></div>
-      <div class="problem-cell"><p>Weak online presence</p></div>
-      <div class="problem-cell"><p>Outdated website</p></div>
-      <div class="problem-cell"><p>Inconsistent Instagram</p></div>
-      <div class="problem-cell"><p>Low trust</p></div>
-      <div class="problem-cell"><p>Missed leads</p></div>
-    </div>
-    <p class="problem-resolve reveal">We fix the digital gaps that cost businesses opportunities.</p>
-  </div>
-</section>
-
-<!-- WORK -->
-<section class="section" id="work">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="kicker">Portfolio</span>
-      <h2>Top 3 Works That Moves Businesses Forward</h2>
-      <p>Placeholder case studies — ready to be replaced with real client work.</p>
-    </div>
-    <div class="work-grid" id="workGrid"></div>
-  </div>
-</section>
-
-
-<!-- RANKUPGRID GROWTH SYSTEM -->
-<section class="section" id="growth-system">
-  <div class="wrap">
-
-    <div class="section-head reveal">
-      <span class="kicker">The RankUpGrid Method</span>
-      <h2>One Strategy. Every Digital Touchpoint Working Together.</h2>
-      <p>
-        We don't treat your website, Google presence, social media and content
-        as separate marketing tasks. We connect them into one growth system.
-      </p>
-    </div>
-
-    <div class="growth-system">
-
-      <div class="growth-card reveal">
-        <span class="growth-number">01</span>
-        <div class="growth-icon">◎</div>
-        <h3>Get Found</h3>
-        <p>
-          Strengthen your Google Business Profile, local SEO and digital
-          visibility so the right customers can discover your business.
-        </p>
-        <span class="growth-services">
-          Google · Maps · Local SEO
-        </span>
-      </div>
-
-      <div class="growth-card reveal">
-        <span class="growth-number">02</span>
-        <div class="growth-icon">◈</div>
-        <h3>Build Trust</h3>
-        <p>
-          Create a professional online presence through social media,
-          content and a website that makes your business look credible.
-        </p>
-        <span class="growth-services">
-          Instagram · Content · Website
-        </span>
-      </div>
-
-      <div class="growth-card reveal">
-        <span class="growth-number">03</span>
-        <div class="growth-icon">↗</div>
-        <h3>Generate Leads</h3>
-        <p>
-          Turn attention into action with conversion-focused landing pages,
-          campaigns and digital experiences designed to generate enquiries.
-        </p>
-        <span class="growth-services">
-          Landing Pages · Campaigns · CRO
-        </span>
-      </div>
-
-      <div class="growth-card reveal">
-        <span class="growth-number">04</span>
-        <div class="growth-icon">∞</div>
-        <h3>Optimize & Grow</h3>
-        <p>
-          Measure performance, identify opportunities and continuously improve
-          the system so your digital presence keeps getting stronger.
-        </p>
-        <span class="growth-services">
-          Analytics · Optimization · Growth
-        </span>
-      </div>
-
-    </div>
-
-    <div class="growth-bottom reveal">
-      <strong>Visibility → Trust → Leads → Growth</strong>
-      <span>That's the RankUpGrid approach.</span>
-    </div>
-
-  </div>
-</section>
-
-<!-- WHY US -->
-<section class="section" id="why">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="kicker">Our approach</span>
-      <h2>We Don't Chase Vanity Metrics. We Build Business Value.</h2>
-    </div>
-    <div class="why-grid">
-      <div class="why-cell reveal"><h3>Strategy over random execution.</h3><p>Every action ties back to a plan built around your business, not a checklist of tactics.</p></div>
-      <div class="why-cell reveal"><h3>Consistency over one-off campaigns.</h3><p>Growth compounds. We build systems designed to run and improve month over month.</p></div>
-      <div class="why-cell reveal"><h3>Business outcomes over vanity metrics.</h3><p>Visibility and engagement matter only when they move your business forward.</p></div>
-      <div class="why-cell reveal"><h3>Long-term growth over quick hacks.</h3><p>We build digital foundations that keep paying off long after the first campaign ends.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- WHO WE WORK WITH -->
-<section class="section who-section" id="who">
-  <div class="wrap">
-
-    <div class="section-head reveal">
-      <span class="kicker">Who it's for</span>
-      <h2>Built for Businesses Ready to Grow</h2>
-      <p>
-        From local businesses to growing companies, we build digital growth
-        systems around your business goals.
-      </p>
-    </div>
-
-    <div class="who-grid reveal">
-
-      <div class="who-card">
-        <span class="who-number">01</span>
-        <div class="who-icon">✚</div>
-        <h3>Healthcare</h3>
-        <p>Build trust, improve local visibility and attract more patients.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-      <div class="who-card">
-        <span class="who-number">02</span>
-        <div class="who-icon">⌖</div>
-        <h3>Local Businesses</h3>
-        <p>Get discovered by customers searching for your services nearby.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-      <div class="who-card">
-        <span class="who-number">03</span>
-        <div class="who-icon">◈</div>
-        <h3>Professional Services</h3>
-        <p>Turn your digital presence into a stronger source of enquiries.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-      <div class="who-card">
-        <span class="who-number">04</span>
-        <div class="who-icon">▦</div>
-        <h3>Retail &amp; Wholesalers</h3>
-        <p>Connect visibility, content and digital experiences to growth.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-      <div class="who-card">
-        <span class="who-number">05</span>
-        <div class="who-icon">⌂</div>
-        <h3>Real Estate</h3>
-        <p>Build credibility and generate attention from potential buyers.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-      <div class="who-card">
-        <span class="who-number">06</span>
-        <div class="who-icon">◉</div>
-        <h3>Restaurants</h3>
-        <p>Increase local discovery and turn digital attention into visits.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-      <div class="who-card">
-        <span class="who-number">07</span>
-        <div class="who-icon">◎</div>
-        <h3>Personal Brands</h3>
-        <p>Create a credible digital identity that builds authority.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-      <div class="who-card">
-        <span class="who-number">08</span>
-        <div class="who-icon">↗</div>
-        <h3>Growing Companies</h3>
-        <p>Build scalable digital systems that support the next stage of growth.</p>
-        <span class="who-arrow">↗</span>
-      </div>
-
-    </div>
-
-    <div class="who-bottom reveal">
-      <span>Not sure where your business fits?</span>
-      <a href="#contact">Let's talk about your growth →</a>
-    </div>
-
-  </div>
-</section>
-
-
-<!-- OUR CLIENTS -->
-<section class="section" id="clients">
-
-  <div class="wrap">
-
-    <div class="section-head reveal">
-      <span class="kicker">Our Clients</span>
-      <h2>Businesses That Trust RankUpGrid</h2>
-      <p>
-        We work with ambitious businesses to build stronger digital
-        visibility, credibility and growth.
-      </p>
-    </div>
-
-  </div>
-
-  <div class="clients-marquee">
-
-    <div class="clients-track">
-
-      <!-- SET 1 -->
-      <div class="client-item">
-        <span>The Iron Tribe</span>
-      </div>
-
-      <div class="client-item">
-        <span>Samruddhi T-Shirts Dadar</span>
-      </div>
-
-      <div class="client-item">
-        <span>BikenMe</span>
-      </div>
-
-      <!-- ADD MORE CLIENTS HERE -->
-      <div class="client-item">
-        <span>Cycle Pro Hub</span>
-      </div>
-
-      <div class="client-item">
-        <span>Pedal Pro Cycling</span>
-      </div>
-
-      <!-- SET 2 - DUPLICATE FOR SEAMLESS LOOP -->
-
-      <div class="client-item">
-        <span>The Iron Tribe</span>
-      </div>
-
-      <div class="client-item">
-        <span>Samruddhi T-Shirts Dadar</span>
-      </div>
-
-      <div class="client-item">
-        <span>BikenMe</span>
-      </div>
-
-      <div class="client-item">
-        <span>Cycle Pro Hub</span>
-      </div>
-
-      <div class="client-item">
-        <span>Pedal Pro Cycling</span>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- SOCIAL PROOF -->
-<section class="section" id="proof">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="kicker">Client voice</span>
-      <h2>What Clients Say</h2>
-    </div>
-    <div class="proof-grid">
-      <div class="proof-card reveal">
-        <p class="quote">"Services are pretty good and helful and team was very supportive."</p>
-        <div class="proof-person"><div class="proof-avatar">BP</div><div><div class="name">Bhavesh Penta</div><div class="biz">Pedal Pro Cycling</div></div></div>
-      </div>
-      <div class="proof-card reveal">
-        <p class="quote">"The Media Grid! it was a great experience working with your team. I really appraciate your professional timely support, and quality of work."</p>
-        <div class="proof-person"><div class="proof-avatar">SG</div><div><div class="name">Sujal Gollar</div><div class="biz">The Iron Tribe</div></div></div>
-      </div>
-      <div class="proof-card reveal">
-        <p class="quote">"The Social Media team at RankUpGrid is exceptional. They truly understand our brand and deliver outstanding results."</p>
-        <div class="proof-person"><div class="proof-avatar">SS</div><div><div class="name">Shivang Samel</div><div class="biz">Samruddhi T-Shirts Dadar</div></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ABOUT + FOUNDER -->
-<section class="section" id="about">
-  <div class="wrap">
-    <div class="about-grid">
-      <div class="reveal">
-        <span class="kicker">About RankUpGrid</span>
-        <h2>We Build Digital Growth Systems, Not Just Campaigns.</h2>
-      </div>
-      <div class="reveal">
-        <p style="color:var(--slate-300); font-size:16px; line-height:1.75;">RankUpGrid combines strategy, local SEO, Google visibility, social media, content, web development, landing pages, lead generation and conversion optimization into a single growth partnership — built for businesses that want a long-term digital advantage, not a one-off campaign.</p>
-        <div class="about-list">
-          <span>Strategy</span><span>Local SEO</span><span>Google visibility</span><span>Social media</span>
-          <span>Content</span><span>Web development</span><span>Landing pages</span><span>Lead generation</span>
-        </div>
-      </div>
-    </div>
-
-  <div class="founder-card reveal">
-
-  <div class="founder-photo">
-    <img src="Images/ceo.jpeg" alt="Pratham Yewle - Founder & CEO">
-  </div>
-
-  <div>
-    <h4>Pratham Yewle</h4>
-    <span class="role">Founder &amp; CEO</span>
-
-    <p>
-      “I started RankUpGrid with one belief: every ambitious business
-      deserves a digital presence that actually works for them.”
-
-      As the Founder & CEO of RankUpGrid, Pratham Yewle focuses on helping
-      businesses become more visible, credible and competitive in the
-      digital world. His approach combines strategy, creativity and
-      technology to turn disconnected marketing activities into one
-      clear growth system.
-
-      For Pratham, digital growth is not about chasing trends. It is about
-      understanding the business, identifying opportunities, executing
-      with purpose and continuously improving what works.
-    </p>
-  </div>
-
-</div>
-</section>
-
-<!-- BIG CTA -->
-<section id="bigcta">
-  <canvas class="cta-grid-bg" id="ctaGridCanvas"></canvas>
-  <div class="wrap" style="position:relative; z-index:2;">
-    <h2 class="reveal">Your next stage of growth starts with a better digital strategy.</h2>
-    <p class="reveal">Let's identify what's holding your digital presence back and build a smarter path forward.</p>
-    <div class="cta-row reveal">
-      <a href="#contact" class="btn btn-primary magnetic">Get a Free Growth Audit</a>
-      <a href="#contact" class="btn btn-ghost magnetic">Talk to RankUpGrid</a>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="section" id="contact">
-  <div class="wrap">
-    <div class="contact-grid">
-      <div class="contact-info reveal">
-        <span class="kicker">Get in touch</span>
-        <h2>Let's Talk Growth.</h2>
-        <p>Tell us about your business and where you want it to go. We'll respond with next steps for your free growth audit.</p>
-        <div class="contact-detail">
-          <a href="tel:8433971377">8433971377</a>
-          <a href="mailto:hello@rankupgrid.com">hello@rankupgrid.com</a>
-          <a href="https://rankupgrid.com">rankupgrid.com</a>
-          <a href="https://instagram.com/rankupgrid">@rankupgrid</a>
-        </div>
-      </div>
-
-      <div class="reveal">
-        <form id="growthForm">
-
-  <div class="f-row">
-
-    <div class="field">
-      <label for="f-name">Name</label>
-      <input
-        id="f-name"
-        name="name"
-        type="text"
-        required
-      />
-    </div>
-
-    <div class="field">
-      <label for="f-biz">Business name</label>
-      <input
-        id="f-biz"
-        name="business"
-        type="text"
-        required
-      />
-    </div>
-
-  </div>
-
-
-  <div class="f-row">
-
-    <div class="field">
-      <label for="f-phone">Phone</label>
-      <input
-        id="f-phone"
-        name="phone"
-        type="tel"
-        required
-      />
-    </div>
-
-    <div class="field">
-      <label for="f-email">Email</label>
-      <input
-        id="f-email"
-        name="email"
-        type="email"
-        required
-      />
-    </div>
-
-  </div>
-
-
-  <div class="field">
-
-    <label for="f-web">
-      Website (if any)
-    </label>
-
-    <input
-      id="f-web"
-      name="website"
-      type="text"
-    />
-
-  </div>
-
-
-  <div class="field">
-
-    <label for="f-need">
-      What do you need help with?
-    </label>
-
-    <select
-      id="f-need"
-      name="service"
-    >
-
-      <option>
-        Google Business Profile & Local SEO
-      </option>
-
-      <option>
-        Social Media Growth
-      </option>
-
-      <option>
-        Websites & Landing Pages
-      </option>
-
-      <option>
-        Digital Marketing
-      </option>
-
-      <option>
-        Not sure — need guidance
-      </option>
-
-    </select>
-
-  </div>
-
-
-  <div class="field">
-
-    <label for="f-msg">
-      Tell us about your business
-    </label>
-
-    <textarea
-      id="f-msg"
-      name="description"
-      rows="4"
-    ></textarea>
-
-  </div>
-
-
-  <button
-    type="submit"
-    class="btn btn-primary magnetic"
-    style="width:fit-content;"
-    id="submitBtn"
-  >
-    Request a Growth Consultation
-  </button>
-
+<svg class="eco" viewBox="0 0 400 400" role="img" aria-label="Growth ecosystem: website, Google visibility, social media and lead generation connected to business growth">
+<g fill="none" stroke="#145BDB" stroke-width="2" class="dash" opacity=".55"><line x1="200" y1="200" x2="200" y2="62"/><line x1="200" y1="200" x2="338" y2="200"/><line x1="200" y1="200" x2="200" y2="338"/><line x1="200" y1="200" x2="62" y2="200"/></g>
+<circle cx="200" cy="200" r="130" fill="none" stroke="var(--line)" stroke-dasharray="2 8"/>
+<g text-anchor="middle" font-family="inherit" font-weight="700" font-size="12">
+<g class="node"><circle cx="200" cy="62" r="44" fill="var(--soft)" stroke="#145BDB"/><text x="200" y="59" fill="var(--ink)">Website</text><text x="200" y="74" fill="var(--ink)" font-size="10" font-weight="500">Development</text></g>
+<g class="node"><circle cx="338" cy="200" r="44" fill="var(--soft)" stroke="#145BDB"/><text x="338" y="197" fill="var(--ink)">Google</text><text x="338" y="212" fill="var(--ink)" font-size="10" font-weight="500">Visibility</text></g>
+<g class="node"><circle cx="200" cy="338" r="44" fill="var(--soft)" stroke="#145BDB"/><text x="200" y="335" fill="var(--ink)">Social</text><text x="200" y="350" fill="var(--ink)" font-size="10" font-weight="500">Media</text></g>
+<g class="node"><circle cx="62" cy="200" r="44" fill="var(--soft)" stroke="#145BDB"/><text x="62" y="197" fill="var(--ink)">Lead</text><text x="62" y="212" fill="var(--ink)" font-size="10" font-weight="500">Generation</text></g>
+<circle cx="200" cy="200" r="52" fill="#145BDB"/><text x="200" y="196" fill="#fff" font-size="13">Business</text><text x="200" y="213" fill="#fff" font-size="13">Growth</text>
+</g></svg>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>Built for Businesses Ready to Grow.</h2>
+<p class="lead">RankUpGrid combines strategy, creativity, technology and digital marketing so ambitious businesses can compete with confidence and grow with a clear plan.</p>
+<div class="cards c4" id="pillars"></div>
+</div></section>
+
+<section id="about"><div class="wrap contact" style="align-items:center">
+<div><h2>Building Stronger Digital Foundations for Ambitious Businesses.</h2>
+<p class="lead">RankUpGrid is a digital growth agency helping businesses strengthen their online presence through strategic marketing, creative execution and modern digital solutions.</p>
+<p class="lead" style="margin-top:14px">We combine technology, creativity and data-driven thinking to help brands build visibility, establish credibility and connect with their target audience.</p></div>
+<div class="cards c2" style="margin:0" id="values"></div>
+</div></section>
+
+<section id="services" class="alt"><div class="wrap">
+<h2>Our Services</h2>
+<p class="lead">Six connected services covering how customers find you, trust you and contact you.</p>
+<div class="cards c3 svc" id="svc"></div>
+</div></section>
+
+<section id="ecosystem"><div class="wrap">
+<h2>Everything Your Business Needs to Grow Digitally.</h2>
+<p class="lead">Each stage feeds the next. Select a stage to see how it fits.</p>
+<div class="chain" role="tablist" id="chain"></div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section id="expertise" class="alt"><div class="wrap">
+<h2>How We Help Businesses Grow</h2>
+<p class="lead">Our expertise, shown through the work we set up and manage for every client.</p>
+<div class="exp" style="margin-top:44px" id="exp"></div>
+</div></section>
+
+<section id="industries"><div class="wrap">
+<h2>Industries We Serve</h2>
+<p class="lead">Every sector has its own customer journey. We shape the strategy around it.</p>
+<div class="cards c4 ind" id="ind"></div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<h2>A Clear Strategy. A Smarter Execution. Measurable Growth.</h2>
+<div class="steps" id="steps"><div class="fill"></div></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Growth Requires More Than Random Marketing.</h2>
+<div class="cards c3" id="why"></div>
+</div></section>
+
+<section class="alt"><div class="wrap" style="max-width:860px">
+<h2>Frequently Asked Questions</h2>
+<div style="margin-top:34px" id="faq"></div>
+</div></section>
+
+<section class="final"><div class="wrap">
+<h2>Ready to Turn Your Digital Presence Into Business Growth?</h2>
+<p>Let’s identify what’s holding your business back and build a smarter digital growth strategy.</p>
+<div class="cta"><a class="btn light" href="#contact">Get Your Free Growth Audit</a><a class="btn outl" href="https://wa.me/918433971377" target="_blank" rel="noopener">Talk to Our Team</a></div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+<div><h2>Start your growth request.</h2>
+<p class="lead">Tell us about your business. We’ll review it and come back with the right next step.</p>
+<div class="info"><a href="mailto:hello@rankupgrid.com">hello@rankupgrid.com</a><a href="tel:+918433971377">+91 8433971377</a><a href="https://rankupgrid.com">rankupgrid.com</a><a href="https://instagram.com/rankupgrid" target="_blank" rel="noopener">Instagram @rankupgrid</a></div></div>
+<form id="form" novalidate>
+<label>Full Name<input name="name" required autocomplete="name"><span class="err"></span></label>
+<label>Business Name<input name="biz" required><span class="err"></span></label>
+<label>Business Email<input name="email" type="email" required autocomplete="email"><span class="err"></span></label>
+<label>Phone Number<input name="phone" type="tel" required autocomplete="tel"><span class="err"></span></label>
+<label>Country<input name="country" required autocomplete="country-name"><span class="err"></span></label>
+<label>Website URL<input name="url" placeholder="https://"><span class="err"></span></label>
+<label>Service Required<select name="service" id="service" required></select><span class="err"></span></label>
+<label>Monthly Marketing Budget (optional)<input name="budget"></label>
+<label class="full">Tell Us About Your Business<textarea name="about" rows="4" required></textarea><span class="err"></span></label>
+<div class="hp" aria-hidden="true"><label>Leave blank<input name="company" tabindex="-1" autocomplete="off"></label></div>
+<button class="btn full" type="submit" style="justify-content:center">Submit Your Growth Request</button>
+<div id="msg" role="status"></div>
 </form>
+</div></section>
+</main>
 
+<footer><div class="wrap f">
+<div><a href="#home" class="logo" style="color:#fff"><span class="rg">RG</span>RankUpGrid</a><p style="margin-top:12px;max-width:34ch">Digital Growth for Ambitious Businesses.</p></div>
+<div class="fl"><a href="#about">About</a><a href="#services">Services</a><a href="#expertise">Expertise</a><a href="#industries">Industries</a><a href="#contact">Contact</a><a href="https://instagram.com/rankupgrid" target="_blank" rel="noopener">Instagram</a></div>
+<p style="width:100%;font-size:.82rem">© 2026 RankUpGrid. All rights reserved.</p>
+</div></footer>
 
-<div id="form-success">
+<div class="sticky"><a class="btn" href="#contact">Get a Free Growth Audit</a></div>
+<a class="wa" href="https://wa.me/918433971377?text=Hi%20RankUpGrid%2C%20I%E2%80%99d%20like%20a%20free%20growth%20audit." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11 19.9L3 29l6.300-1.900A13 13 0 1 0 16 3zm0 23.700c-2 0-3.900-.6-5.500-1.600l-.4-.2-3.700 1.100 1.200-3.600-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200l-1 1.200c-.2.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.800c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.200 2.100.9 2.900 1 3.900.8.600-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500-.1-.2-.3-.3-.6-.4z"/></svg></a>
 
-  <div class="check">✓</div>
-
-  Thank you. Your growth conversation starts here.
-
-</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="footer-top">
-      <div>
-        <div class="logo" style="margin-bottom:14px;"></span>RankUpGrid</div>
-        <p class="footer-tagline">Digital Growth for Ambitious Businesses</p>
-      </div>
-      <div>
-        <h5>Navigation</h5>
-        <a href="#hero">Home</a>
-        <a href="#services">Services</a>
-        <a href="#process">Process</a>
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-      </div>
-      <div>
-        <h5>Services</h5>
-        <a href="#services">Local SEO</a>
-        <a href="#services">Social Media</a>
-        <a href="#services">Websites</a>
-        <a href="#services">Digital Marketing</a>
-      </div>
-      <div>
-        <h5>Contact</h5>
-        <a href="tel:8433971377">8433971377</a>
-        <a href="mailto:hello@rankupgrid.com">hello@rankupgrid.com</a>
-        <a href="https://instagram.com/rankupgrid">@rankupgrid</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> RankUpGrid. All rights reserved.</span>
-      <div class="footer-legal">
-        <a href="#">Privacy Policy</a>
-        <a href="#">Terms &amp; Conditions</a>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<!-- Case study modal -->
-<div id="modal-overlay">
-  <div class="modal-box">
-    <button class="modal-close" id="modalClose">✕</button>
-    <div id="modalContent"></div>
-  </div>
-</div>
-
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"RankUpGrid","url":"https://rankupgrid.com","email":"hello@rankupgrid.com","telephone":"+918433971377","slogan":"Digital Growth for Ambitious Businesses","sameAs":["https://instagram.com/rankupgrid"]}</script>
 <script>
-/* ============ DATA — easy to replace with real projects/testimonials later ============ */
-const PROJECTS = [
-  {
-    tag: "Cycle Rental Store",
-    client: "The Iron Tribe",
-    logo: "Images/favicon.png",
-    frame: "browser",
-
-    summary:
-      "A rental cycle store in Mumbai was struggling to get leads from their Google My Business listing. We optimized their profile and implemented a local SEO strategy to increase visibility and drive more leads.",
-
-    challenge:
-      "They aren't getting enough leads from their Google My Business listing, and they want to grow their business.",
-
-    strategy:
-      "So we optimized their Google My Business profile and implemented a targeted local SEO strategy.",
-
-    built:
-      "Google Business Profile optimization, Local SEO content, Review management.",
-
-    execution:
-      "Well optimized their Google My Business profile.",
-
-    results:
-      "Their percentage grew by +180%.",
-
-    learnings:
-      "Not just having a GBP is enough; it should be well optimized so people can reach you through Maps."
-  },
-
-  {
-    tag: "Social Growth",
-    client: "Samruddhi T-shirts Dadar",
-    logo: "Images/samruddhitshirtlogo.png",
-    frame: "mobile",
-
-    summary:
-      "A social media growth campaign for a t-shirt brand in Dadar, Mumbai. We implemented a targeted strategy to increase engagement and reach.",
-
-    challenge:
-      "Their reels are not reaching enough audience and they want to grow their business.",
-
-    strategy:
-      "We implemented a targeted social media strategy to increase engagement and reach.",
-
-    built:
-      "Content calendar, Reels, Static content, Creative direction, Social media optimization.",
-
-    execution:
-      "We created a content calendar and produced engaging Reels and static content, while optimizing their social media profiles for better visibility.",
-
-    results:
-      "Their engagement and reach increased by +110%.",
-
-    learnings:
-      "Not just consistency but also running paid ads on social media is important to reach more audience and grow business."
-  },
-
-  {
-    tag: "E-commerce Website",
-    client: "BikenMe",
-    logo: "Images/bikenmelogo.jpg",
-    frame: "maps",
-
-    summary:
-      "E-commerce website for a helmet store in Mumbai. We implemented a targeted local SEO strategy to increase visibility and drive more bookings.",
-
-    challenge:
-      "They want to sell their products online and they want to grow their business.",
-
-    strategy:
-      "We created an E-commerce website and implemented a targeted local SEO strategy to increase visibility and drive traffic to their online store.",
-
-    built:
-      "SEO optimized E-commerce website, Google Business Profile optimization, Local SEO content.",
-
-    execution:
-      "Created an E-commerce website and optimized their Google Business Profile, while producing local SEO content to improve their search engine rankings.",
-
-    results:
-      "Now they are getting more leads and sales from their online store.",
-
-    learnings:
-      "Offline store is not enough to grow business, having an online presence is very important to reach more audience and grow business."
-  }
-];
-
-/* ============ Preloader ============ */
-window.addEventListener('load', () => {
-  setTimeout(() => document.getElementById('preloader').classList.add('hide'), 900);
-});
-
-/* ============ Navbar scroll state ============ */
-const navEl = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  navEl.classList.toggle('scrolled', window.scrollY > 40);
-}, {passive:true});
-
-/* ============ Mobile menu ============ */
-const burgerBtn = document.getElementById('burgerBtn');
-const mobileMenu = document.getElementById('mobile-menu');
-burgerBtn.addEventListener('click', () => mobileMenu.classList.add('open'));
-document.getElementById('closeMBtn').addEventListener('click', () => mobileMenu.classList.remove('open'));
-mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
-
-/* ============ Reveal on scroll ============ */
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const revealEls = document.querySelectorAll('.reveal');
-if(reduceMotion){
-  revealEls.forEach(el => el.classList.add('in'));
-} else {
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, {threshold:0.15});
-  revealEls.forEach(el => io.observe(el));
-}
-
-/* ============ Brand statement word reveal ============ */
-(function(){
-  const el = document.getElementById('statementText');
-  const text = el.textContent.trim();
-  el.innerHTML = text.split(' ').map(w => `<span class="word">${w}</span>`).join(' ');
-  const words = el.querySelectorAll('.word');
-  if(reduceMotion){ words.forEach(w=>w.classList.add('on')); return; }
-  function update(){
-    const rect = el.getBoundingClientRect();
-    const vh = window.innerHeight;
-    const progress = Math.min(1, Math.max(0, (vh*0.8 - rect.top) / (rect.height + vh*0.3)));
-    const activeCount = Math.floor(progress * words.length);
-    words.forEach((w,i) => w.classList.toggle('on', i < activeCount));
-  }
-  window.addEventListener('scroll', update, {passive:true});
-  update();
-})();
-
-/* ============ Service accordion ============ */
-document.querySelectorAll('.service-item').forEach(item => {
-  item.addEventListener('click', () => {
-    const wasActive = item.classList.contains('active');
-    document.querySelectorAll('.service-item').forEach(i => i.classList.remove('active'));
-    if(!wasActive) item.classList.add('active');
-  });
-});
-
-/* ============ Hero canvas — growth grid ============ */
-(function(){
-  const canvas = document.getElementById('heroCanvas');
-  const ctx = canvas.getContext('2d');
-  const labels = ["Google","Instagram","Website","Content","SEO","Leads","Analytics"];
-  let W,H,DPR;
-  let nodes = [];
-  let mouse = {x:0,y:0,active:false};
-
-  function resize(){
-    const rect = canvas.parentElement.getBoundingClientRect();
-    DPR = Math.min(window.devicePixelRatio||1, 2);
-    W = rect.width; H = rect.height;
-    canvas.width = W*DPR; canvas.height = H*DPR;
-    canvas.style.width = W+'px'; canvas.style.height = H+'px';
-    ctx.setTransform(DPR,0,0,DPR,0,0);
-    buildNodes();
-  }
-  function buildNodes(){
-    nodes = labels.map((label,i) => {
-      const angle = (i/labels.length) * Math.PI*2;
-      const radius = Math.min(W,H)*0.36;
-      return {
-        label,
-        baseX: W/2 + Math.cos(angle)*radius,
-        baseY: H/2 + Math.sin(angle)*radius,
-        x:0,y:0,
-        drift: Math.random()*Math.PI*2,
-        speed: 0.4 + Math.random()*0.3
-      };
-    });
-  }
-  canvas.parentElement.addEventListener('mousemove', (e) => {
-    const rect = canvas.getBoundingClientRect();
-    mouse.x = e.clientX - rect.left; mouse.y = e.clientY - rect.top; mouse.active = true;
-  });
-  canvas.parentElement.addEventListener('mouseleave', () => mouse.active = false);
-
-  let t = 0;
-  function draw(){
-    t += 0.012;
-    ctx.clearRect(0,0,W,H);
-    const cx = W/2, cy = H/2;
-
-    // parallax offset from mouse
-    const px = mouse.active ? (mouse.x - cx)/cx : 0;
-    const py = mouse.active ? (mouse.y - cy)/cy : 0;
-
-    nodes.forEach(n => {
-      n.x = n.baseX + Math.sin(t*n.speed + n.drift)*8 + px*14;
-      n.y = n.baseY + Math.cos(t*n.speed + n.drift)*8 + py*14;
-    });
-
-    // center node
-    const center = {x: cx + px*8, y: cy + py*8};
-
-    // connecting lines
-    ctx.lineWidth = 1;
-    nodes.forEach(n => {
-      const grad = ctx.createLinearGradient(center.x, center.y, n.x, n.y);
-      grad.addColorStop(0, 'rgba(91,139,245,0.5)');
-      grad.addColorStop(1, 'rgba(91,139,245,0.05)');
-      ctx.strokeStyle = grad;
-      ctx.beginPath();
-      ctx.moveTo(center.x, center.y);
-      ctx.lineTo(n.x, n.y);
-      ctx.stroke();
-    });
-
-    // center glow node
-    let g = ctx.createRadialGradient(center.x,center.y,0,center.x,center.y,46);
-    g.addColorStop(0,'rgba(143,180,255,0.9)');
-    g.addColorStop(1,'rgba(47,111,237,0)');
-    ctx.fillStyle = g;
-    ctx.beginPath(); ctx.arc(center.x,center.y,46,0,Math.PI*2); ctx.fill();
-    ctx.fillStyle = '#0d1424';
-    ctx.beginPath(); ctx.arc(center.x,center.y,20,0,Math.PI*2); ctx.fill();
-    ctx.strokeStyle = 'rgba(226,236,255,0.35)'; ctx.lineWidth=1;
-    ctx.beginPath(); ctx.arc(center.x,center.y,20,0,Math.PI*2); ctx.stroke();
-
-    // outer nodes
-    ctx.font = '12px Inter, sans-serif';
-    ctx.textAlign = 'center';
-    nodes.forEach(n => {
-      let ng = ctx.createRadialGradient(n.x,n.y,0,n.x,n.y,28);
-      ng.addColorStop(0,'rgba(47,111,237,0.35)');
-      ng.addColorStop(1,'rgba(47,111,237,0)');
-      ctx.fillStyle = ng;
-      ctx.beginPath(); ctx.arc(n.x,n.y,28,0,Math.PI*2); ctx.fill();
-
-      ctx.fillStyle = '#0d1424';
-      ctx.beginPath(); ctx.arc(n.x,n.y,4.5,0,Math.PI*2); ctx.fill();
-      ctx.strokeStyle = 'rgba(143,180,255,0.8)'; ctx.lineWidth=1.2;
-      ctx.beginPath(); ctx.arc(n.x,n.y,4.5,0,Math.PI*2); ctx.stroke();
-
-      ctx.fillStyle = 'rgba(169,182,214,0.85)';
-      ctx.fillText(n.label, n.x, n.y - 14);
-    });
-
-    requestAnimationFrame(draw);
-  }
-  window.addEventListener('resize', resize);
-  resize();
-  if(!reduceMotion){ requestAnimationFrame(draw); } else {
-    // draw one static frame
-    draw = function(){}; // noop guard not needed, but keep single frame
-  }
-})();
-
-/* ============ Growth ecosystem diagram ============ */
-(function(){
-  const stage = document.getElementById('ecoStage');
-  const linesSvg = document.getElementById('ecoLines');
-  const caption = document.getElementById('ecoCaption');
-  let nodeEls = [];
-
-  function build(){
-    stage.querySelectorAll('.eco-node').forEach(n=>n.remove());
-    linesSvg.innerHTML = '';
-    const rect = stage.getBoundingClientRect();
-    const cx = rect.width/2, cy = rect.height/2;
-    const radius = rect.width*0.38;
-
-    ECO_NODES.forEach((node,i) => {
-      const angle = (i/ECO_NODES.length)*Math.PI*2 - Math.PI/2;
-      const x = cx + Math.cos(angle)*radius;
-      const y = cy + Math.sin(angle)*radius;
-
-      const line = document.createElementNS('http://www.w3.org/2000/svg','line');
-      line.setAttribute('x1', cx); line.setAttribute('y1', cy);
-      line.setAttribute('x2', x); line.setAttribute('y2', y);
-      line.dataset.index = i;
-      linesSvg.appendChild(line);
-
-      const el = document.createElement('div');
-      el.className = 'eco-node';
-      el.style.left = (x - 52) + 'px';
-      el.style.top = (y - 52) + 'px';
-      el.textContent = node.label;
-      el.addEventListener('mouseenter', () => {
-        line.classList.add('active');
-        el.classList.add('active');
-        caption.innerHTML = `<b>${node.label}:</b> ${node.desc}`;
-      });
-      el.addEventListener('mouseleave', () => {
-        line.classList.remove('active');
-        el.classList.remove('active');
-      });
-      stage.appendChild(el);
-    });
-  }
-  window.addEventListener('resize', build);
-  // build after layout settles
-  setTimeout(build, 50);
-})();
-
-/* ============ Big CTA background grid canvas ============ */
-(function(){
-  const canvas = document.getElementById('ctaGridCanvas');
-  const ctx = canvas.getContext('2d');
-  let W,H,DPR,t=0;
-  function resize(){
-    const rect = canvas.parentElement.getBoundingClientRect();
-    DPR = Math.min(window.devicePixelRatio||1,2);
-    W = rect.width; H = rect.height;
-    canvas.width = W*DPR; canvas.height = H*DPR;
-    canvas.style.width=W+'px'; canvas.style.height=H+'px';
-    ctx.setTransform(DPR,0,0,DPR,0,0);
-  }
-  function draw(){
-    t += reduceMotion ? 0 : 0.15;
-    ctx.clearRect(0,0,W,H);
-    const gap = 64;
-    ctx.strokeStyle = 'rgba(143,180,255,0.08)';
-    ctx.lineWidth = 1;
-    const offset = t % gap;
-    for(let x = -gap + offset; x < W+gap; x += gap){
-      ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,H); ctx.stroke();
-    }
-    for(let y = 0; y < H+gap; y += gap){
-      ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke();
-    }
-    requestAnimationFrame(draw);
-  }
-  window.addEventListener('resize', resize);
-  resize();
-  requestAnimationFrame(draw);
-})();
-
-/* ============ Portfolio cards + modal ============ */
-(function(){
-  const grid = document.getElementById('workGrid');
-  const overlay = document.getElementById('modal-overlay');
-  const modalContent = document.getElementById('modalContent');
-
-  PROJECTS.forEach((p, idx) => {
-    const card = document.createElement('div');
-    card.className = 'work-card reveal';
-    card.innerHTML = `
-  <div class="work-thumb">
-    <div class="browser-chrome"><i></i><i></i><i></i></div>
-    <img 
-      src="${p.logo}" 
-      alt="${p.client} logo"
-      class="client-logo"
-    />
-  </div>
-
-  <div class="work-info">
-    <span class="tag">${p.tag}</span>
-    <h3>${p.client}</h3>
-    <p>${p.summary}</p>
-  </div>;
-      <div class="work-info">
-        <span class="tag">${p.tag}</span>
-        <h3>${p.client}</h3>
-        <p>${p.summary}</p>
-      </div>`;
-    card.addEventListener('click', () => openModal(idx));
-    grid.appendChild(card);
-    if(reduceMotion) card.classList.add('in');
-    else { const io2 = new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in'); io2.unobserve(e.target);}})},{threshold:0.15}); io2.observe(card); }
-  });
-
-  function openModal(idx){
-    const p = PROJECTS[idx];
-    modalContent.innerHTML = `
-      <span class="m-tag">${p.tag}</span>
-      <h3>${p.client}</h3>
-      <div class="m-block"><h5>The Challenge</h5><p>${p.challenge}</p></div>
-      <div class="m-block"><h5>The Strategy</h5><p>${p.strategy}</p></div>
-      <div class="m-block"><h5>What We Built</h5><p>${p.built}</p></div>
-      <div class="m-block"><h5>Execution</h5><p>${p.execution}</p></div>
-      <div class="m-block"><h5>Results</h5><p>${p.results}</p></div>
-      <div class="m-block"><h5>Key Learnings</h5><p>${p.learnings}</p></div>
-    `;
-    overlay.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeModal(){
-    overlay.classList.remove('open');
-    document.body.style.overflow = '';
-  }
-  document.getElementById('modalClose').addEventListener('click', closeModal);
-  overlay.addEventListener('click', (e) => { if(e.target === overlay) closeModal(); });
-  document.addEventListener('keydown', (e) => { if(e.key === 'Escape') closeModal(); });
-})();
-
-/* ============ Contact form (no backend — UI only) ============ */
-
-
-const GOOGLE_SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbwe-T40sJYBE-bdi5aTQHBHyGoyKuuIQHCTGKeCpx4uVt3KBe8eG-bomup5ziA0s1nh/exec";
-
-const growthForm =
-    document.getElementById("growthForm");
-
-const submitBtn =
-    growthForm.querySelector("button[type='submit']");
-
-const successMessage =
-    document.getElementById("form-success");
-
-const googleFrame =
-    document.getElementById("googleSheetFrame");
-
-let formSubmitted = false;
-
-
-// Submit form
-growthForm.addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    // Prevent double submission
-    if (formSubmitted) return;
-
-    formSubmitted = true;
-
-    submitBtn.disabled = true;
-    submitBtn.innerHTML = "Sending...";
-
-
-    // Send form directly to Google Apps Script
-    growthForm.method = "POST";
-
-    growthForm.action = GOOGLE_SCRIPT_URL;
-
-    growthForm.target = "googleSheetFrame";
-
-
-    // Native browser submission
-    growthForm.submit();
-
-
-    // Give Google Apps Script time to save the data
-    setTimeout(function() {
-
-        growthForm.style.display = "none";
-
-        if (successMessage) {
-            successMessage.classList.add("show");
-        }
-
-        growthForm.reset();
-
-        formSubmitted = false;
-
-        submitBtn.disabled = false;
-
-        submitBtn.innerHTML =
-            "Request a Growth Consultation →";
-
-    }, 1500);
-
-});
-
-
-/* ============ Magnetic buttons ============ */
-if(!reduceMotion){
-  document.querySelectorAll('.magnetic').forEach(btn => {
-    btn.addEventListener('mousemove', (e) => {
-      const r = btn.getBoundingClientRect();
-      const x = e.clientX - r.left - r.width/2;
-      const y = e.clientY - r.top - r.height/2;
-      btn.style.transform = `translate(${x*0.18}px, ${y*0.35}px)`;
-    });
-    btn.addEventListener('mouseleave', () => btn.style.transform = 'translate(0,0)');
-  });
-}
-
-/* ============ Footer year ============ */
-document.getElementById('year').textContent = new Date().getFullYear();
+const I={eye:'<circle cx="12" cy="12" r="3"/><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/>',shield:'<path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',chat:'<path d="M21 12a8 8 0 0 1-11.500 7.200L4 20l1-4.500A8 8 0 1 1 21 12z"/>',target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',pin:'<path d="M12 21s7-6.200 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/>',cam:'<rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.500"/><path d="M8 6l1.500-2h5L16 6"/>',pen:'<path d="M4 20l1-4L17 4l3 3L8 19z"/>',code:'<path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/>',search:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/>',mega:'<path d="M3 11v3l12 5V6L3 11z"/><path d="M18 9a4 4 0 0 1 0 6"/>',layers:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',heart:'<path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.500A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/>',route:'<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/>',chart:'<path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/>',hand:'<path d="M3 12l5-5 4 3 4-3 5 5-9 8z"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/>'};
+const ic=k=>`<div class="ic"><svg viewBox="0 0 24 24">${I[k]}</svg></div>`;
+const $=id=>document.getElementById(id);
+const card=(k,t,p,x='')=>`<div class="card">${ic(k)}<h3>${t}</h3><p>${p}</p>${x}</div>`;
+$('pillars').innerHTML=[['eye','Visibility','Appear where your customers search, on Google, Maps and social.'],['shield','Credibility','Look established and trustworthy at every first impression.'],['chat','Engagement','Give your audience reasons to follow, respond and return.'],['target','Conversion','Turn attention into enquiries, calls and bookings.']].map(a=>card(...a)).join('');
+$('values').innerHTML=[['target','Strategy','Every action ties back to a business goal.'],['pen','Creativity','Distinct brand expression, not templates.'],['code','Technology','Fast, modern builds and clean tracking.'],['hand','Partnership','Ongoing optimization, not one-off tasks.']].map(a=>card(...a)).join('');
+const S=[['pin','Google Business Profile Optimization','Strengthen how your business appears on Google Search and Maps.',['Profile setup and optimization','Google Maps visibility','Local SEO strategy','Category and keyword optimization','Review management strategy','Competitor analysis']],
+['chat','Social Media Management','A clear brand voice and consistent presence, led by strategy.',['Instagram management','Social media strategy','Content calendars','Brand positioning','Audience engagement','Account optimization']],
+['cam','Content Creation','Scroll-stopping creatives built around your brand story.',['Professional reels','Creative posts and carousels','Promotional creatives','Brand storytelling','Short-form video strategy']],
+['code','Website Development','Fast, responsive websites built to turn visitors into enquiries.',['Business websites','Landing pages','Conversion-focused design','Website redesign','Performance optimization']],
+['search','SEO &amp; Organic Growth','Build lasting search visibility through technical and content work.',['On-page and technical SEO','Keyword research','Local SEO','Content strategy','Search visibility improvements']],
+['mega','Digital Advertising','Paid campaigns designed around lead generation.',['Meta Ads','Google Ads','Lead generation campaigns','Campaign optimization','Retargeting','Performance reporting']]];
+$('svc').innerHTML=S.map(s=>card(s[0],s[1],s[2],`<ul>${s[3].map(x=>`<li>${x}</li>`).join('')}</ul><a class="more" href="#contact" data-svc="${s[1].replace(/&amp;/,'&')}">Learn More</a>`)).join('');
+const E=[['Google Business Profile Optimization','l','We structure your profile so customers find accurate, complete information at the moment they search.',['Categories, services and descriptions','Photos, posts and Q&amp;A setup','Review response strategy']],
+['Local SEO &amp; Google Maps Visibility','l','We align your local presence with the searches nearby customers actually make.',['Local keyword mapping','Citation and listing consistency','Competitor gap review']],
+['Social Media Management','g','We plan, publish and manage your channels around one clear brand direction.',['Content calendar','Profile optimization','Community engagement']],
+['Content Creation','g','Reels, carousels and creatives produced to match your brand and goals.',['Short-form video concepts','Carousel and post design','Promotional creatives']],
+['Website Development','w','Websites built mobile-first, structured for search and designed to prompt action.',['Responsive build','Conversion-focused layouts','Speed and technical SEO basics']],
+['SEO &amp; Organic Growth','w','A steady programme of technical fixes and content that earns search visibility.',['Technical audit','On-page optimization','Content planning']],
+['Meta &amp; Google Advertising','f','Campaigns structured around your offer, audience and enquiry goals.',['Campaign architecture','Audience and keyword targeting','Tracking and reporting setup']],
+['Lead Generation Strategy','f','We connect traffic sources to clear enquiry paths so interest becomes conversation.',['Funnel mapping','Landing and form optimization','Follow-up flow planning']]];
+const M={l:'<i class="b"></i><i style="width:70%"></i><i style="width:55%"></i><div class="row"><i></i><i></i><i></i></div>',g:'<div class="row"><i></i><i class="b"></i><i></i></div><div class="row"><i class="b"></i><i></i><i></i></div>',w:'<i class="b" style="width:30%"></i><div class="row"><i style="flex:2"></i><i></i></div><i style="width:80%"></i>',f:'<i style="width:100%"></i><i style="width:74%"></i><i class="b" style="width:48%"></i><i style="width:26%"></i>'};
+$('exp').innerHTML=E.map(e=>`<div class="card exp"><div class="mock" aria-hidden="true">${M[e[1]]}</div><h3>${e[0]}</h3><p>${e[2]}</p><ul>${e[3].map(x=>`<li>${x}</li>`).join('')}</ul><a class="more" href="#contact" data-svc="${e[0].replace(/&amp;/g,'&')}">Discuss This Service</a></div>`).join('');
+const N=[['Industries','Healthcare &amp; Dental Clinics','heart','Patients search before they book. Strong Maps profiles, clear service pages and trusted content help clinics get chosen.'],
+['Local Businesses','Local Businesses','pin','Nearby customers decide fast. Local SEO and an optimized Google profile put you in front of them.'],
+['x','Real Estate','layers','Buyers compare many options. Property-focused content, lead forms and targeted ads help you capture serious interest.'],
+['x','Restaurants &amp; Hospitality','cam','Food is visual. Reels, Maps visibility and reservation-ready pages turn browsing into bookings.'],
+['x','Retail &amp; Wholesalers','layers','Catalogue clarity, local discovery and campaign retargeting help stores reach repeat and new buyers.'],
+['x','Professional Services','shield','Trust drives choice. Clear positioning, search visibility and credible content support consultation requests.'],
+['x','Fitness &amp; Wellness','heart','Community and consistency matter. Social content, local search and offer-led campaigns support sign-ups.'],
+['x','Startups &amp; Growing Companies','route','Limited budgets need focus. We build foundations first, then scale channels as you grow.']];
+$('ind').innerHTML=N.map(n=>card(n[2],n[1],n[3])).join('');
+const P=[['Discover','Understand the business and its objectives.'],['Audit','Analyze its current digital presence and identify opportunities.'],['Strategize','Build a customized growth strategy.'],['Execute','Implement, optimize and manage campaigns.'],['Improve','Track performance, report progress and continuously improve.']];
+$('steps').innerHTML+=P.map((p,i)=>`<div class="step"><b>${i+1}</b><div><h3>${p[0]}</h3><p>${p[1]}</p></div></div>`).join('');
+const W=[['route','Customized Strategies','Plans built around your business, market and goals, not a fixed package.'],['layers','Multiple Digital Growth Services','Search, social, content, web and ads under one team and one strategy.'],['chart','Data-Driven Decisions','We track what matters and let the data guide what we change.'],['chat','Transparent Communication','Clear updates on what is being done and why.'],['gear','Consistent Optimization','Digital channels improve with steady refinement, so we keep refining.'],['hand','Long-Term Partnership Mindset','We aim to be your growth partner for the long run.']];
+$('why').innerHTML=W.map(a=>card(...a)).join('');
+const C=[['Strategy','We start with your goals, audience and market, then define where effort will matter most.'],['Brand Presence','A consistent identity across your website, profiles and content builds recognition and trust.'],['Visibility','Local SEO, Google Business Profile and organic search help the right people find you.'],['Engagement','Social content and community interaction keep your audience connected.'],['Lead Generation','Ads, landing pages and forms turn interest into enquiries you can follow up.'],['Growth','Reporting and optimization feed back into strategy, so the system keeps improving.']];
+$('chain').innerHTML=C.map((c,i)=>`<button role="tab" aria-selected="${i==0}" data-i="${i}">${c[0]}</button>`).join('');
+const sp=i=>{$('panel').innerHTML=`<h3>${C[i][0]}</h3><p>${C[i][1]}</p>`;document.querySelectorAll('#chain button').forEach((b,j)=>b.setAttribute('aria-selected',j==i))};
+$('chain').onclick=e=>{const b=e.target.closest('button');if(b)sp(+b.dataset.i)};sp(0);
+const F=[['What services does RankUpGrid offer?','We offer Google Business Profile optimization, local SEO, social media management, content creation, website development, SEO and organic growth, and Meta and Google advertising.'],['Do you work with international clients?','Yes. We work with businesses in India, the USA, the UK, the UAE, Canada and Australia, and communicate remotely.'],['Do you provide customized marketing packages?','Yes. After understanding your business and audit, we recommend the services that fit your goals and budget.'],['How does Google Business Profile optimization work?','We complete and optimize your profile, align categories, services and keywords, plan reviews and updates, and review local competitors.'],['Do you manage Instagram accounts?','Yes. We handle strategy, content calendars, content creation, account optimization and audience engagement.'],['Do you build business websites?','Yes. We build responsive business websites and landing pages focused on speed, search readiness and conversion, and redesign existing sites.'],['How do you measure campaign performance?','We set tracking up in advance and report on the metrics tied to your goals, such as profile actions, traffic, enquiries and campaign data.'],['Do you offer monthly digital marketing retainers?','Yes. Many services are delivered as monthly partnerships with ongoing optimization and reporting.'],['How can I get a free growth audit?','Submit the form on this page or message us on WhatsApp. We will review your digital presence and share the next steps.']];
+$('faq').innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+const sel=$('service');['Google Business Profile Optimization','Social Media Management','Content Creation','Website Development','SEO','Meta Ads','Google Ads','Complete Digital Growth Solution','Other'].forEach(o=>sel.add(new Option(o,o)));
+sel.insertBefore(new Option('Select a service',''),sel.firstChild);sel.selectedIndex=0;
+document.addEventListener('click',e=>{const a=e.target.closest('[data-svc]');if(!a)return;const v=a.dataset.svc;const m={'Local SEO & Google Maps Visibility':'Google Business Profile Optimization','SEO & Organic Growth':'SEO','Meta & Google Advertising':'Meta Ads','Lead Generation Strategy':'Complete Digital Growth Solution','Digital Advertising':'Meta Ads'};const t=m[v]||v;[...sel.options].forEach(o=>{if(o.value===t)sel.value=t})});
+$('burger').onclick=()=>{const l=$('links'),o=l.classList.toggle('open');$('burger').setAttribute('aria-expanded',o)};
+$('links').onclick=()=>{$('links').classList.remove('open')};
+new IntersectionObserver((en,ob)=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');ob.unobserve(x.target)}}),{threshold:.3}).observe($('steps'));
+$('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f)),msg=$('msg');let bad=false;
+const set=(n,t)=>{const el=f.elements[n];el.parentElement.querySelector('.err').textContent=t||'';if(t)bad=true};
+set('name',d.name.trim().length<2?'Enter your full name.':'');set('biz',d.biz.trim()?'':'Enter your business name.');
+set('email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email.trim())?'':'Enter a valid email address.');
+set('phone',/^[+\d][\d\s().-]{6,}$/.test(d.phone.trim())?'':'Enter a valid phone number.');set('country',d.country.trim()?'':'Enter your country.');
+set('url',!d.url.trim()||/^https?:\/\/.+\..+/.test(d.url.trim())?'':'Start the address with https://');
+set('service',d.service?'':'Choose a service.');set('about',d.about.trim().length<10?'Add a short description (10+ characters).':'');
+msg.className='';if(bad){msg.className='bad';msg.textContent='Please fix the highlighted fields and submit again.';return}
+if(d.company){return}
+try{const t=+localStorage.getItem('rug_last')||0;if(Date.now()-t<30000){msg.className='bad';msg.textContent='Please wait a few seconds before submitting again.';return}localStorage.setItem('rug_last',Date.now())}catch(_){}
+const txt=`New growth request%0AName: ${encodeURIComponent(d.name)}%0ABusiness: ${encodeURIComponent(d.biz)}%0AEmail: ${encodeURIComponent(d.email)}%0APhone: ${encodeURIComponent(d.phone)}%0ACountry: ${encodeURIComponent(d.country)}%0AWebsite: ${encodeURIComponent(d.url||'-')}%0AService: ${encodeURIComponent(d.service)}%0ABudget: ${encodeURIComponent(d.budget||'-')}%0AAbout: ${encodeURIComponent(d.about)}`;
+msg.className='ok';msg.innerHTML=`Thank you, ${d.name.split(' ')[0].replace(/[<>&]/g,'')}. Your request is ready. <a href="https://wa.me/918433971377?text=${txt}" target="_blank" rel="noopener"><b>Send it on WhatsApp</b></a> or <a href="mailto:hello@rankupgrid.com?subject=Growth%20request%20from%20${encodeURIComponent(d.biz)}&body=${txt.replace(/%0A/g,'%0D%0A')}"><b>email it</b></a>.`;});
 </script>
-<iframe
-    name="googleSheetFrame"
-    id="googleSheetFrame"
-    style="display:none;">
-</iframe>
 </body>
 </html>
